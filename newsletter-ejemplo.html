@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Campus en movimiento - Maqueta de newsletter con datos de ejemplo</title>
+<style>
+:root{--v:#72076F;--m:#92278F;--pk:#E85D9E;--yl:#FFC107;--tl:#17A2B8;--gr:#2FB380;--dk:#2A0F29;--dk2:#4A2548;--cr:#FBF7F2;--ink:#2B2530;--mute:#6E6672;--rule:#E8DDE6;--lav:#F7EAF6}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:linear-gradient(180deg,#EDE2EC 0,#F4EEF3 400px,#F4EEF3 100%);font-family:"Segoe UI",Calibri,Arial,sans-serif;color:var(--ink);line-height:1.55;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.aviso{background:#FFC107;color:#2A0F29;text-align:center;font-size:13px;font-weight:600;padding:8px 16px;letter-spacing:.02em}.wrap{max-width:780px;margin:0 auto;background:var(--cr);box-shadow:0 20px 60px rgba(42,15,41,.25);overflow:hidden}
+a{color:var(--v)}
+svg.ic{width:100%;height:100%;display:block}
+
+/* ---------- Cabecera ---------- */
+.mast{position:relative;background:radial-gradient(120% 140% at 85% 0%,#92278F 0,#72076F 38%,#2A0F29 100%);color:#fff;padding:26px 36px 120px;overflow:hidden}
+.mast .deco{position:absolute;inset:0;pointer-events:none}
+.mast-top{position:relative;z-index:2;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:#F0D2EE}
+.mast-top b{font-weight:600;color:#FFC107}
+.mast h1{position:relative;z-index:2;margin:34px 0 0;font-family:"Segoe UI Black","Arial Black",Impact,sans-serif;font-weight:900;font-size:clamp(54px,12.5vw,104px);line-height:.86;letter-spacing:-.03em;text-transform:uppercase}
+.mast h1 span{display:block}
+.mast h1 .l2{font-family:Georgia,"Times New Roman",serif;font-style:italic;font-weight:400;text-transform:none;letter-spacing:-.02em;color:#FFC107;font-size:.86em;margin-top:2px}
+.mast .tagline{position:relative;z-index:2;margin:18px 0 0;max-width:440px;font-size:17px;color:#F6E3F4}
+.chips{position:relative;z-index:2;display:flex;gap:8px;flex-wrap:wrap;margin-top:22px}
+.chip{font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;padding:5px 13px;border-radius:99px;border:1.5px solid rgba(255,255,255,.55);color:#fff;backdrop-filter:blur(2px)}
+.chip:nth-child(1){background:var(--pk);border-color:var(--pk)}.chip:nth-child(2){background:var(--tl);border-color:var(--tl)}.chip:nth-child(3){background:var(--yl);border-color:var(--yl);color:#3A2A00}.chip:nth-child(4){background:var(--gr);border-color:var(--gr)}
+.sticker{position:absolute;z-index:3;right:34px;top:92px;width:132px;height:132px;border-radius:50%;background:var(--yl);color:#2A0F29;display:flex;flex-direction:column;align-items:center;justify-content:center;transform:rotate(12deg);box-shadow:0 8px 0 rgba(0,0,0,.18);text-align:center;animation:bob 5s ease-in-out infinite}
+.sticker:before{content:"";position:absolute;inset:7px;border:2px dashed rgba(42,15,41,.55);border-radius:50%}
+.sticker small{font-size:11px;letter-spacing:.18em;text-transform:uppercase}
+.sticker strong{font-family:"Segoe UI Black","Arial Black",sans-serif;font-size:50px;line-height:1}
+.sticker em{font-family:Georgia,serif;font-size:13px}
+@keyframes bob{0%,100%{transform:rotate(12deg) translateY(0)}50%{transform:rotate(9deg) translateY(-8px)}}
+@keyframes drift{0%,100%{transform:translate(0,0)}50%{transform:translate(10px,-12px)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+/* ---------- Nota de tapa ---------- */
+.cover{position:relative;z-index:5;margin:-82px 24px 0;background:#fff;border-radius:26px;box-shadow:0 18px 40px rgba(42,15,41,.22);display:grid;grid-template-columns:1fr 1.08fr;overflow:hidden}
+.cover .art{background:linear-gradient(160deg,#92278F,#72076F 60%,#4A2548);position:relative;min-height:340px}
+.cover .art svg{position:absolute;inset:0;width:100%;height:100%}
+.cover .txt{padding:28px 30px 26px}
+.kick{display:inline-block;font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:#fff;background:var(--pk);padding:3px 12px;border-radius:99px;margin-bottom:12px}
+.cover h2{font-family:Georgia,"Times New Roman",serif;font-weight:400;font-size:33px;line-height:1.06;margin:0 0 12px;color:var(--dk)}
+.cover h2 em{color:var(--m)}
+.cover p{margin:0 0 10px;font-size:15.5px}
+.btns{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+.btn{display:inline-block;text-decoration:none;font-size:14px;font-weight:600;padding:9px 18px;border-radius:99px;transition:transform .2s,box-shadow .2s}
+.btn.p{background:linear-gradient(90deg,var(--v),var(--pk));color:#fff;box-shadow:0 5px 14px rgba(114,7,111,.35)}
+.btn.o{border:2px solid var(--v);color:var(--v)}
+.btn:hover{transform:translateY(-3px)}
+
+/* ---------- Cifras ---------- */
+.sect{padding:34px 24px 0}
+.sh{display:flex;align-items:center;gap:12px;margin:0 0 16px}
+.sh h2{margin:0;font-family:Georgia,serif;font-weight:400;font-size:27px;color:var(--dk)}
+.sh:after{content:"";flex:1;height:3px;border-radius:3px;background:repeating-linear-gradient(90deg,var(--pk) 0 10px,transparent 10px 16px)}
+.big3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.big{border-radius:20px;padding:18px 18px 16px;color:#fff;position:relative;overflow:hidden;min-height:150px;transition:transform .25s}
+.big:hover{transform:translateY(-5px) rotate(-.6deg)}
+.big:after{content:"";position:absolute;right:-30px;bottom:-30px;width:110px;height:110px;border-radius:50%;border:16px solid rgba(255,255,255,.18)}
+.big b{display:block;font-family:"Segoe UI Black","Arial Black",sans-serif;font-weight:900;font-size:42px;line-height:1;letter-spacing:-.02em}
+.big span{display:block;margin-top:8px;font-size:14px;max-width:150px}
+.b1{background:linear-gradient(140deg,#92278F,#72076F)}.b2{background:linear-gradient(140deg,#17A2B8,#0F7C8D)}.b3{background:linear-gradient(140deg,#F0A92B,#E85D9E)}
+.dist{margin-top:18px;background:#fff;border-radius:20px;padding:16px 18px 14px;border:1px solid var(--rule)}
+.dist h3{margin:0 0 10px;font-size:14px;letter-spacing:.06em;text-transform:uppercase;color:var(--dk2)}
+.bar{display:flex;height:34px;border-radius:99px;overflow:hidden;background:#EEE}
+.bar i{display:block;height:100%;width:0;animation:grow 1.4s .3s cubic-bezier(.2,.8,.2,1) forwards}
+.bar i:nth-child(1){background:var(--gr);--t:var(--w1)}.bar i:nth-child(2){background:var(--yl);--t:var(--w2)}.bar i:nth-child(3){background:var(--pk);--t:var(--w3)}
+@keyframes grow{to{width:var(--t)}}
+.legend{display:flex;gap:18px;flex-wrap:wrap;margin-top:10px;font-size:13.5px;color:var(--mute)}
+.legend span:before{content:"";display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:6px;background:var(--c)}
+
+/* ---------- Tarjetas (bento) ---------- */
+.bento{display:grid;grid-template-columns:repeat(6,1fr);gap:12px}
+.card{position:relative;border-radius:22px;padding:20px 20px 16px;background:#fff;border:1px solid var(--rule);overflow:hidden;transition:transform .25s,box-shadow .25s;break-inside:avoid}
+.card:hover{transform:translateY(-5px);box-shadow:0 14px 30px rgba(42,15,41,.18)}
+.s4{grid-column:span 4}.s2{grid-column:span 2}.s3{grid-column:span 3}.s6{grid-column:span 6}
+.tag{display:inline-block;font-size:11px;letter-spacing:.14em;text-transform:uppercase;padding:2px 11px;border-radius:99px;margin-bottom:8px;color:#fff}
+.card h3{font-family:Georgia,serif;font-weight:400;font-size:22px;line-height:1.15;margin:0 0 6px;padding-right:58px}.card.pink h3{padding-right:0}.card>*:not(.ico){position:relative;z-index:1}
+.card p{margin:0 0 7px;font-size:14.5px}
+.card .ico{position:absolute;right:12px;top:12px;width:62px;height:62px;opacity:.95}
+.card.dark{color:#fff;background:linear-gradient(135deg,#72076F,#2A0F29)}
+.card.dark a{color:#FFC107}
+.card.dark .tag{background:var(--yl);color:#3A2A00}
+.card.dark:before{content:"";position:absolute;right:-40px;bottom:-60px;width:200px;height:200px;border-radius:50%;background:radial-gradient(circle,rgba(232,93,158,.55),transparent 70%)}
+.card.pink{background:var(--pk);color:#fff;border:0}
+.card.pink .tag{background:rgba(255,255,255,.25)}
+.card.pink .num{font-family:"Segoe UI Black","Arial Black",sans-serif;font-size:76px;line-height:.9;letter-spacing:-.04em}
+.card.yel{background:#FFE9A8;border:0}.card.yel .tag{background:var(--v)}
+.card.yel:after{content:"";position:absolute;right:-24px;bottom:-24px;width:90px;height:90px;border-radius:50%;background:var(--yl);z-index:0}
+.card.tea{background:#DDF1F4;border:0}.card.tea .tag{background:var(--tl)}
+.card.grn{background:#DCF3E9;border:0}.card.grn .tag{background:var(--gr)}
+.card.lav{background:var(--lav);border:0}.card.lav .tag{background:var(--m)}
+.card.tea .ico,.card.grn .ico,.card.lav .ico,.card.yel .ico{color:var(--dk2)}
+.card.dark .ico{color:#fff}
+.card.pink .ico{color:#fff}
+.more{font-size:14px;font-weight:600;text-decoration:none}
+.more:after{content:" \2192"}
+
+/* ---------- Hoja de ruta ---------- */
+.road{margin-top:34px;padding:24px 24px 26px;background:var(--dk);color:#fff;position:relative;overflow:hidden}
+.road:before{content:"";position:absolute;left:-60px;top:-60px;width:220px;height:220px;border-radius:50%;border:30px solid rgba(232,93,158,.25)}
+.road h2{position:relative;margin:0 0 4px;font-family:Georgia,serif;font-weight:400;font-size:27px}
+.road h2 em{color:var(--yl)}
+.road>p{position:relative;margin:0 0 20px;color:#E8CFE6;font-size:14.5px;max-width:520px}
+.steps{position:relative;display:grid;grid-template-columns:repeat(5,1fr);gap:8px}
+.steps:before{content:"";position:absolute;left:5%;right:5%;top:30px;border-top:3px dashed rgba(255,255,255,.4)}
+.step{position:relative;text-align:center;font-size:13.5px}
+.step i{display:flex;width:62px;height:62px;margin:0 auto 8px;border-radius:50%;align-items:center;justify-content:center;font-style:normal;font-family:"Segoe UI Black","Arial Black",sans-serif;font-size:24px;color:#2A0F29;border:4px solid var(--dk);transition:transform .25s}
+.step:hover i{transform:scale(1.15) rotate(-6deg)}
+.step:nth-child(1) i{background:var(--yl)}.step:nth-child(2) i{background:var(--pk)}.step:nth-child(3) i{background:var(--tl)}.step:nth-child(4) i{background:var(--gr)}.step:nth-child(5) i{background:#fff}
+
+/* ---------- Agenda ---------- */
+.agenda{display:grid;gap:10px}
+.ev{display:grid;grid-template-columns:78px 1fr;gap:14px;align-items:center;background:#fff;border-radius:18px;border:1px solid var(--rule);padding:10px 16px 10px 10px;transition:transform .2s;break-inside:avoid}
+.ev:hover{transform:translateX(6px)}
+.date{border-radius:14px;text-align:center;padding:6px 0 7px;color:#fff;line-height:1}
+.date b{display:block;font-family:"Segoe UI Black","Arial Black",sans-serif;font-size:30px}
+.date small{font-size:11px;letter-spacing:.14em;text-transform:uppercase}
+.ev:nth-child(1) .date{background:var(--v)}.ev:nth-child(2) .date{background:var(--tl)}.ev:nth-child(3) .date{background:var(--pk)}
+.ev h4{margin:0;font-size:16px;color:var(--dk)}
+.ev p{margin:2px 0 0;font-size:13.5px;color:var(--mute)}
+
+/* ---------- Pregunta ---------- */
+.ask{margin:34px 24px 0;border-radius:24px;padding:24px 26px;background:var(--yl);color:#2A0F29;position:relative;overflow:hidden}
+.ask:after{content:"?";position:absolute;right:16px;bottom:-44px;font-family:"Segoe UI Black","Arial Black",sans-serif;font-size:200px;line-height:1;color:rgba(255,255,255,.45)}
+.ask small{letter-spacing:.16em;text-transform:uppercase;font-size:11.5px}
+.ask h2{margin:4px 0 8px;font-family:Georgia,serif;font-weight:400;font-size:27px;line-height:1.1;max-width:480px}
+.ask p{margin:0 0 12px;max-width:480px;font-size:15px}
+.ask .btn{background:var(--dk);color:#fff;position:relative;z-index:2}
+
+/* ---------- Equipo ---------- */
+.team{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}
+.mem{background:#fff;border-radius:18px;border:1px solid var(--rule);padding:14px 10px 12px;text-align:center;transition:transform .25s;break-inside:avoid}
+.mem:hover{transform:translateY(-6px)}
+.mem .av{width:58px;height:58px;border-radius:50%;margin:0 auto 8px;padding:12px;color:#fff}
+.mem:nth-child(1) .av{background:var(--v)}.mem:nth-child(2) .av{background:var(--pk)}.mem:nth-child(3) .av{background:var(--tl)}.mem:nth-child(4) .av{background:var(--gr)}.mem:nth-child(5) .av{background:#E0A81B}
+.mem h4{margin:0 0 3px;font-size:13px;line-height:1.2;color:var(--dk)}
+.mem p{margin:0;font-size:12px;line-height:1.35;color:var(--mute)}
+.lead{font-family:Georgia,serif;font-style:italic;color:var(--m);margin:-6px 0 14px;font-size:16px}
+
+/* ---------- Pie ---------- */
+.foot{position:relative;margin-top:40px;background:var(--dk);color:#E8CFE6;padding:44px 34px 28px;font-size:13.5px}
+.foot svg.wave{position:absolute;left:0;top:-1px;width:100%;height:34px}
+.foot a{color:#FFC107}
+.foot .brand{font-family:"Segoe UI Black","Arial Black",sans-serif;text-transform:uppercase;letter-spacing:.04em;color:#fff;font-size:18px}
+.foot .brand em{font-family:Georgia,serif;text-transform:none;font-weight:400;color:var(--yl)}
+.foot p{margin:6px 0}
+
+/* ---------- Aparición ---------- */
+.rv{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}
+.rv.on{opacity:1;transform:none}
+
+@media(max-width:620px){
+ .cover{grid-template-columns:1fr}.cover .art{min-height:260px}
+ .big3{grid-template-columns:1fr}.big span{max-width:none}
+ .s4,.s2,.s3{grid-column:span 6}
+ .steps{grid-template-columns:1fr 1fr}.steps:before{display:none}
+ .team{grid-template-columns:1fr 1fr}
+ .sticker{width:96px;height:96px;top:96px;right:16px}.sticker strong{font-size:34px}
+ .mast{padding:22px 20px 110px}
+}
+/* ---------- Entrevista ---------- */
+.inter{display:grid;grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);gap:26px;align-items:start;background:#fff;border-radius:28px;padding:26px 24px 24px;box-shadow:0 14px 34px rgba(42,15,41,.12);border:1px solid var(--rule);position:relative;overflow:hidden}
+.inter:before{content:"";position:absolute;right:-60px;top:-60px;width:200px;height:200px;border-radius:50%;background:radial-gradient(circle,rgba(255,193,7,.45),transparent 70%)}
+.photos{position:relative;min-height:430px}
+.ph{position:absolute;margin:0;background:#fff;padding:8px 8px 30px;box-shadow:0 10px 24px rgba(42,15,41,.28);transition:transform .3s}
+.ph:hover{transform:rotate(0) scale(1.04)!important;z-index:5}
+.ph .pi{position:relative;overflow:hidden;background:linear-gradient(160deg,#EFE3EF,#D9C4D8)}
+.ph .pi svg{position:absolute;inset:0;width:100%;height:100%}
+.ph .pi img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.ph figcaption{position:absolute;left:8px;right:8px;bottom:6px;text-align:center;font-family:"Segoe Print","Bradley Hand ITC","Comic Sans MS",cursive;font-size:12.5px;color:var(--dk2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ph:before{content:"";position:absolute;left:50%;top:-12px;width:70px;height:22px;background:rgba(255,193,7,.75);transform:translateX(-50%) rotate(-3deg);box-shadow:0 2px 4px rgba(0,0,0,.12)}
+.ph.p1{left:2%;top:10px;width:62%;transform:rotate(-3deg)}.ph.p1 .pi{aspect-ratio:3/4}
+.ph.p2{right:0;top:0;width:44%;transform:rotate(5deg)}.ph.p2 .pi{aspect-ratio:1/1}.ph.p2:before{background:rgba(232,93,158,.7)}
+.ph.p3{right:2%;bottom:6px;width:46%;transform:rotate(-2deg)}.ph.p3 .pi{aspect-ratio:4/3}.ph.p3:before{background:rgba(23,162,184,.7)}
+.qa{position:relative;z-index:2}
+.qa .kick{display:inline-block;font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:#fff;background:var(--tl);padding:3px 12px;border-radius:99px;margin-bottom:10px}
+.qa h3{font-family:Georgia,serif;font-weight:400;font-size:30px;line-height:1.05;margin:0;color:var(--dk)}
+.qa .role{margin:4px 0 14px;font-size:14px;color:var(--m);font-weight:600}
+.qa blockquote{margin:0 0 14px;padding:12px 16px 12px 20px;border-left:6px solid var(--pk);background:var(--lav);border-radius:0 16px 16px 0;font-family:Georgia,serif;font-style:italic;font-size:18px;line-height:1.35;color:var(--dk2)}
+.qa dl{margin:0}
+.qa dt{font-weight:700;font-size:14px;color:var(--v);margin-top:10px}
+.qa dt:before{content:"P  ";display:inline-block;background:var(--v);color:#fff;border-radius:50%;width:20px;height:20px;line-height:20px;text-align:center;font-size:11px;margin-right:6px}
+.qa dd{margin:3px 0 0 26px;font-size:14.5px}
+.qa .btn{margin-top:14px}
+@media(max-width:620px){.inter{grid-template-columns:1fr}.photos{min-height:380px}}
+@media print{.inter,.ph{break-inside:avoid}.ph{box-shadow:0 4px 10px rgba(42,15,41,.25)}}
+@page{size:A4;margin:0}
+@media print{
+ body{background:#fff}
+ .wrap{max-width:none;width:100%;box-shadow:none}
+ .rv{opacity:1!important;transform:none!important;transition:none}
+ .sticker,.deco *{animation:none!important}
+ .bar i{animation:none!important;width:var(--t)!important}
+ .ev,.card,.mem,.big,.dist,.road,.ask,.cover{break-inside:avoid}
+ .btn{box-shadow:none}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}.bar i{width:var(--t)!important}}
+</style>
+</head>
+<body>
+
+<!-- Íconos reutilizables: no modificar. Se llaman con use href="#i-nombre" y toman el color del texto. -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="i-laptop" viewBox="0 0 64 64"><path d="M14 40 L14 18 Q14 14 18 14 L46 14 Q50 14 50 18 L50 40" fill="#fff" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><path d="M8 44 L56 44 L52 50 L12 50 Z" fill="currentColor"/><path d="M22 24 L42 24 M22 31 L36 31" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></symbol>
+ <symbol id="i-book" viewBox="0 0 64 64"><path d="M10 14 Q22 10 32 16 Q42 10 54 14 L54 48 Q42 44 32 50 Q22 44 10 48 Z" fill="#fff" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><path d="M32 16 L32 50" stroke="currentColor" stroke-width="3"/><path d="M16 22 L26 24 M16 30 L26 32 M38 24 L48 22 M38 32 L48 30" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></symbol>
+ <symbol id="i-cap" viewBox="0 0 64 64"><path d="M32 12 L58 24 L32 36 L6 24 Z" fill="currentColor" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><path d="M16 31 L16 42 Q32 52 48 42 L48 31" fill="#fff" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><path d="M56 26 L56 42" stroke="#FFC107" stroke-width="3.4" stroke-linecap="round"/><circle cx="56" cy="45" r="3.4" fill="#FFC107"/></symbol>
+ <symbol id="i-chat" viewBox="0 0 64 64"><path d="M10 14 L46 14 Q52 14 52 20 L52 34 Q52 40 46 40 L28 40 L18 50 L18 40 L14 40 Q10 40 10 34 Z" fill="#fff" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><circle cx="22" cy="27" r="2.6" fill="currentColor"/><circle cx="31" cy="27" r="2.6" fill="currentColor"/><circle cx="40" cy="27" r="2.6" fill="currentColor"/><path d="M40 46 L52 46 L58 54 L58 46" fill="#FFC107" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/></symbol>
+ <symbol id="i-chart" viewBox="0 0 64 64"><path d="M10 52 L54 52" stroke="currentColor" stroke-width="3.4" stroke-linecap="round"/><rect x="14" y="32" width="9" height="20" fill="#17A2B8" stroke="currentColor" stroke-width="2.4"/><rect x="28" y="20" width="9" height="32" fill="#FFC107" stroke="currentColor" stroke-width="2.4"/><rect x="42" y="12" width="9" height="40" fill="#E85D9E" stroke="currentColor" stroke-width="2.4"/></symbol>
+ <symbol id="i-calendar" viewBox="0 0 64 64"><rect x="10" y="14" width="44" height="40" rx="5" fill="#fff" stroke="currentColor" stroke-width="3"/><path d="M10 26 L54 26" stroke="currentColor" stroke-width="3"/><path d="M20 8 L20 18 M44 8 L44 18" stroke="currentColor" stroke-width="3.4" stroke-linecap="round"/><circle cx="22" cy="36" r="3" fill="currentColor"/><circle cx="32" cy="36" r="3" fill="#FFC107"/><circle cx="42" cy="36" r="3" fill="currentColor"/><circle cx="22" cy="46" r="3" fill="currentColor"/><circle cx="32" cy="46" r="3" fill="currentColor"/></symbol>
+ <symbol id="i-users" viewBox="0 0 64 64"><circle cx="24" cy="22" r="9" fill="#fff" stroke="currentColor" stroke-width="3"/><path d="M8 52 Q8 36 24 36 Q40 36 40 52 Z" fill="#fff" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><circle cx="44" cy="25" r="7" fill="#FFC107" stroke="currentColor" stroke-width="3"/><path d="M38 52 Q38 40 50 40 Q60 40 60 52 Z" fill="#E85D9E" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/></symbol>
+ <symbol id="i-gear" viewBox="0 0 64 64"><path d="M32 8 L36 14 L42 12 L44 19 L51 20 L50 27 L56 31 L51 36 L53 43 L46 44 L43 50 L36 48 L32 54 L28 48 L21 50 L18 44 L11 43 L13 36 L8 31 L14 27 L13 20 L20 19 L22 12 L28 14 Z" fill="#FFC107" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round"/><circle cx="32" cy="32" r="8" fill="#fff" stroke="currentColor" stroke-width="3"/></symbol>
+ <symbol id="i-net" viewBox="0 0 64 64"><path d="M32 16 L14 44 M32 16 L50 44 M14 44 L50 44" stroke="currentColor" stroke-width="3" fill="none"/><circle cx="32" cy="16" r="8" fill="#FFC107" stroke="currentColor" stroke-width="3"/><circle cx="14" cy="44" r="8" fill="#fff" stroke="currentColor" stroke-width="3"/><circle cx="50" cy="44" r="8" fill="#E85D9E" stroke="currentColor" stroke-width="3"/></symbol>
+ <symbol id="i-shield" viewBox="0 0 64 64"><path d="M32 8 L54 16 L54 32 Q54 48 32 58 Q10 48 10 32 L10 16 Z" fill="#fff" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><path d="M22 32 L29 39 L43 24" fill="none" stroke="#2FB380" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+ <symbol id="i-door" viewBox="0 0 64 64"><path d="M16 54 L16 12 Q16 8 20 8 L44 8 Q48 8 48 12 L48 54 Z" fill="#fff" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><circle cx="40" cy="32" r="3" fill="currentColor"/><path d="M6 54 L58 54" stroke="currentColor" stroke-width="3.4" stroke-linecap="round"/><path d="M24 22 L40 22 M24 30 L34 30" stroke="#FFC107" stroke-width="3" stroke-linecap="round"/></symbol>
+ <symbol id="i-folder" viewBox="0 0 64 64"><path d="M8 18 Q8 14 12 14 L26 14 L32 20 L52 20 Q56 20 56 24 L56 48 Q56 52 52 52 L12 52 Q8 52 8 48 Z" fill="#FFC107" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><path d="M8 28 L56 28" stroke="currentColor" stroke-width="2.6"/></symbol>
+ <symbol id="i-crown" viewBox="0 0 64 64"><path d="M8 46 L12 20 L24 32 L32 14 L40 32 L52 20 L56 46 Z" fill="#FFC107" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><path d="M8 52 L56 52" stroke="currentColor" stroke-width="3.4" stroke-linecap="round"/></symbol>
+</svg>
+
+<div class="wrap"><div class="aviso">Maqueta de diseño con datos de ejemplo: las cifras, los nombres y los programas no son reales.</div>
+
+<!-- ================= CABECERA ================= -->
+<header class="mast">
+ <svg class="deco" viewBox="0 0 780 520" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+  <defs><pattern id="pt" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.6" fill="#fff" opacity=".28"/></pattern></defs>
+  <rect x="0" y="0" width="780" height="520" fill="url(#pt)" opacity=".7"/>
+  <g style="animation:drift 9s ease-in-out infinite"><circle cx="640" cy="120" r="150" fill="none" stroke="#E85D9E" stroke-width="26" opacity=".55"/></g>
+  <g style="transform-origin:640px 120px;animation:spin 60s linear infinite"><circle cx="640" cy="120" r="196" fill="none" stroke="#fff" stroke-width="2" stroke-dasharray="3 14" stroke-linecap="round" opacity=".5"/></g>
+  <circle cx="60" cy="300" r="70" fill="#17A2B8" opacity=".35"/>
+  <path d="M0 400 C150 320 280 470 430 400 S680 300 780 380 L780 520 L0 520 Z" fill="#E85D9E" opacity=".95"/>
+  <path d="M0 440 C160 370 300 500 450 440 S690 350 780 420 L780 520 L0 520 Z" fill="#FFC107" opacity=".95"/>
+  <path d="M0 480 C170 430 320 520 470 476 S700 410 780 462 L780 520 L0 520 Z" fill="#FBF7F2"/>
+  <path d="M96 80 l5 12 l12 5 l-12 5 l-5 12 l-5 -12 l-12 -5 l12 -5 Z" fill="#FFC107"/>
+  <path d="M560 250 l4 9 l9 4 l-9 4 l-4 9 l-4 -9 l-9 -4 l9 -4 Z" fill="#fff"/>
+ </svg>
+ <div class="mast-top"><span>Universidad de ejemplo</span><span><b>Número 0</b> &middot; Octubre</span></div>
+ <div class="sticker" aria-label="Número 0"><small>Número</small><strong>0</strong><em>edición piloto</em></div>
+ <h1><span>Campus</span><span class="l2">en movimiento</span></h1>
+ <p class="tagline">El newsletter del Sistema de Educación a Distancia: novedades, ideas y datos del campus virtual.</p>
+ <div class="chips"><span class="chip">Aulas</span><span class="chip">Datos</span><span class="chip">Ideas</span><span class="chip">Capacitación</span></div>
+</header>
+
+<!-- ================= NOTA DE TAPA ================= -->
+<section class="cover rv">
+ <div class="art">
+  <svg viewBox="0 0 360 420" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Ilustración: un aula virtual rodeada por satélites que representan mensajes, datos, bibliografía y calendario">
+   <defs><pattern id="pt2" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.3" fill="#fff" opacity=".25"/></pattern></defs>
+   <rect width="360" height="420" fill="url(#pt2)"/>
+   <g style="transform-origin:180px 210px;animation:spin 70s linear infinite"><circle cx="180" cy="210" r="150" fill="none" stroke="#fff" stroke-width="2" stroke-dasharray="2 12" stroke-linecap="round" opacity=".7"/></g>
+   <circle cx="180" cy="210" r="104" fill="none" stroke="#E85D9E" stroke-width="3" opacity=".8"/>
+   <circle cx="180" cy="210" r="86" fill="#FFC107"/>
+   <g transform="translate(120 164)"><rect width="120" height="92" rx="12" fill="#fff"/><path d="M0 12 Q0 0 12 0 L108 0 Q120 0 120 12 L120 22 L0 22 Z" fill="#2A0F29"/><circle cx="11" cy="11" r="3" fill="#E85D9E"/><circle cx="21" cy="11" r="3" fill="#FFC107"/><circle cx="31" cy="11" r="3" fill="#2FB380"/><rect x="10" y="32" width="100" height="14" rx="7" fill="#92278F"/><rect x="10" y="52" width="70" height="8" rx="4" fill="#CDB5CC"/><rect x="10" y="66" width="86" height="8" rx="4" fill="#E4D3E3"/><circle cx="102" cy="68" r="9" fill="#17A2B8"/></g>
+   <g transform="translate(56 90)"><circle r="30" fill="#E85D9E" stroke="#fff" stroke-width="3"/><g transform="translate(-19 -19) scale(.6)" style="color:#fff"><use href="#i-chat" width="64" height="64"/></g></g>
+   <g transform="translate(316 120)"><circle r="30" fill="#17A2B8" stroke="#fff" stroke-width="3"/><g transform="translate(-19 -19) scale(.6)" style="color:#fff"><use href="#i-chart" width="64" height="64"/></g></g>
+   <g transform="translate(58 332)"><circle r="30" fill="#2FB380" stroke="#fff" stroke-width="3"/><g transform="translate(-19 -19) scale(.6)" style="color:#fff"><use href="#i-book" width="64" height="64"/></g></g>
+   <g transform="translate(308 340)"><circle r="30" fill="#fff" stroke="#FFC107" stroke-width="3"/><g transform="translate(-19 -19) scale(.6)" style="color:#72076F"><use href="#i-calendar" width="64" height="64"/></g></g>
+   <g transform="translate(180 48)"><circle r="24" fill="#FFC107"/><g transform="translate(-15 -15) scale(.47)" style="color:#2A0F29"><use href="#i-cap" width="64" height="64"/></g></g>
+   <path d="M56 90 L112 152 M316 120 L250 170 M58 332 L120 262 M308 340 L240 260" stroke="#fff" stroke-width="2" stroke-dasharray="4 6" opacity=".7"/>
+   <path d="M300 40 l4 10 l10 4 l-10 4 l-4 10 l-4 -10 l-10 -4 l10 -4 Z" fill="#fff"/>
+  </svg>
+ </div>
+ <div class="txt">
+  <span class="kick">Nota de tapa</span>
+  <h2>1.250 aulas, <em>una sola mirada</em></h2>
+  <p>En octubre leímos, una por una, las 800 aulas que hoy están abiertas a estudiantes. Es la primera foto completa del campus virtual: qué funciona, qué descansó y qué podemos mejorar entre todas y todos.</p>
+  <p>La buena noticia: ocho de cada diez aulas de este año tuvieron estudiantes conectados en el último mes. La tarea que viene: ordenar el archivo y acordar una forma común de armar aulas y de calificar.</p>
+  <div class="btns"><a class="btn p" href="#">Leer el diagnóstico</a><a class="btn o" href="#">Explorar el mapa</a></div>
+ </div>
+</section>
+
+<!-- ================= CIFRAS ================= -->
+<section class="sect rv">
+ <div class="sh"><h2>El campus en cifras</h2></div>
+ <div class="big3">
+  <div class="big b1"><b data-to="560">560</b><span>aulas con estudiantes activos este mes</span></div>
+  <div class="big b2"><b data-to="48300">48.300</b><span>inscripciones en aulas visibles</span></div>
+  <div class="big b3"><b data-to="168">168</b><span>aulas visibles sin movimiento: las vamos a revisar</span></div>
+ </div>
+ <div class="dist">
+  <h3>Cómo se reparten las 800 aulas visibles</h3>
+  <div class="bar" style="--w1:70%;--w2:9%;--w3:21%"><i></i><i></i><i></i></div>
+  <div class="legend"><span style="--c:#2FB380">Activas, 560 (70 %)</span><span style="--c:#FFC107">Actividad baja, 72 (9 %)</span><span style="--c:#E85D9E">En desuso, 168 (21 %)</span></div>
+ </div>
+</section>
+
+<!-- ================= TARJETAS ================= -->
+<section class="sect">
+ <div class="sh"><h2>En este número</h2></div>
+ <div class="bento">
+
+  <article class="card dark s4 rv">
+   <svg class="ico ic" aria-hidden="true"><use href="#i-door"/></svg>
+   <span class="tag">Modelo</span>
+   <h3>Curso de ingreso: doce aulas, todas activas</h3>
+   <p>El programa de ingreso a distancia es una de las pocas propuestas en las que todas las aulas registran estudiantes conectados. Tiene 420 inscripciones y una estructura sencilla que otras propuestas pueden copiar. &ldquo;Armamos todas las aulas con los mismos bloques y eso nos ordenó el año.&rdquo; (Cita de ejemplo.)</p>
+   <a class="more" href="#">Ver la categoría en el campus</a>
+  </article>
+
+  <article class="card pink s2 rv">
+   <span class="tag">Dato</span>
+   <div class="num">35</div>
+   <h3>aulas mencionan rúbricas</h3>
+   <p>Vamos a reunirlas en un banco institucional para que cualquier docente parta de un buen ejemplo.</p>
+  </article>
+
+  <article class="card yel s3 rv">
+   <svg class="ico ic" aria-hidden="true" style="width:54px;height:54px"><use href="#i-book"/></svg>
+   <span class="tag">Idea</span>
+   <h3>Una hoja de ruta de una página para cada aula</h3>
+   <p>Hoy el cronograma aparece en el 31 por ciento de las aulas y la bibliografía en el 28. Proponemos los mismos bloques en todas. Escribinos si querés probarla en tu cátedra.</p>
+  </article>
+
+  <article class="card tea s3 rv">
+   <svg class="ico ic" aria-hidden="true" style="width:54px;height:54px"><use href="#i-calendar"/></svg>
+   <span class="tag">Capacitación</span>
+   <h3>Taller: armá tu aula en cinco bloques</h3>
+   <p>Jueves 15 de octubre, a las 18, por videollamada. Abierto a docentes de todas las carreras; la inscripción se hace desde el campus.</p>
+   <a class="more" href="#">Inscribirme</a>
+  </article>
+
+  <article class="card grn s3 rv">
+   <svg class="ico ic" aria-hidden="true" style="width:54px;height:54px"><use href="#i-folder"/></svg>
+   <span class="tag">Aviso</span>
+   <h3>Revisión de aulas sin movimiento</h3>
+   <p>En las próximas semanas el SEAD enviará a cada decanato la lista de aulas visibles sin accesos de estudiantes en más de 90 días, para ocultarlas o respaldarlas. Si alguna debe seguir abierta, avisanos.</p>
+  </article>
+
+  <article class="card lav s3 rv">
+   <svg class="ico ic" aria-hidden="true" style="width:54px;height:54px"><use href="#i-net"/></svg>
+   <span class="tag">Recurso</span>
+   <h3>Mapa del campus con enlaces directos</h3>
+   <p>Reúne las 240 categorías del campus, con buscador y accesos a cada sección. Sirve para encontrar una carrera, un posgrado o una cátedra sin recorrer el árbol completo.</p>
+   <a class="more" href="#">Abrir el mapa</a>
+  </article>
+
+ </div>
+</section>
+
+<!-- ================= ENTREVISTA ================= -->
+<section class="sect rv">
+ <div class="sh"><h2>Entrevista</h2></div>
+ <div class="inter">
+  <div class="photos">
+   <!-- FOTOS: guardar las imágenes en la carpeta img, junto a este archivo, con estos nombres. Si el archivo no existe se ve un marco de reemplazo. -->
+   <figure class="ph p1"><div class="pi"><svg viewBox="0 0 120 150" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><circle cx="60" cy="58" r="24" fill="#B79DB6"/><path d="M12 150 Q12 98 60 98 Q108 98 108 150 Z" fill="#B79DB6"/><g transform="translate(86 118)"><rect x="-14" y="-10" width="28" height="20" rx="4" fill="#fff" opacity=".9"/><circle r="6" fill="#92278F"/><rect x="-6" y="-14" width="10" height="5" rx="2" fill="#fff" opacity=".9"/></g></svg><img src="img/entrevista-1.jpg" alt="Retrato de la persona entrevistada" onerror="this.style.display='none'"></div><figcaption>Ana Pérez</figcaption></figure>
+   <figure class="ph p2"><div class="pi"><svg viewBox="0 0 120 150" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><circle cx="60" cy="58" r="24" fill="#B79DB6"/><path d="M12 150 Q12 98 60 98 Q108 98 108 150 Z" fill="#B79DB6"/><g transform="translate(86 118)"><rect x="-14" y="-10" width="28" height="20" rx="4" fill="#fff" opacity=".9"/><circle r="6" fill="#92278F"/><rect x="-6" y="-14" width="10" height="5" rx="2" fill="#fff" opacity=".9"/></g></svg><img src="img/entrevista-2.jpg" alt="La persona entrevistada en su aula o espacio de trabajo" onerror="this.style.display='none'"></div><figcaption>En su aula</figcaption></figure>
+   <figure class="ph p3"><div class="pi"><svg viewBox="0 0 120 150" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><circle cx="60" cy="58" r="24" fill="#B79DB6"/><path d="M12 150 Q12 98 60 98 Q108 98 108 150 Z" fill="#B79DB6"/><g transform="translate(86 118)"><rect x="-14" y="-10" width="28" height="20" rx="4" fill="#fff" opacity=".9"/><circle r="6" fill="#92278F"/><rect x="-6" y="-14" width="10" height="5" rx="2" fill="#fff" opacity=".9"/></g></svg><img src="img/entrevista-3.jpg" alt="Foto de una clase o actividad" onerror="this.style.display='none'"></div><figcaption>Una clase</figcaption></figure>
+  </div>
+  <div class="qa">
+   <span class="kick">Entrevista del mes</span>
+   <h3>Ana Pérez</h3>
+   <p class="role">Profesora de Historia &middot; Facultad de ejemplo (personaje ficticio)</p>
+   <blockquote>&ldquo;Cuando las y los estudiantes saben dónde está cada cosa, la clase empieza antes.&rdquo;</blockquote>
+   <dl>
+    <dt>¿Cómo empezó a trabajar con el campus virtual?</dt><dd>Con un aula vacía y mucha curiosidad. Al principio subía los textos de la cátedra y poco más; después sumé foros y entregas.</dd>
+    <dt>¿Qué actividad le funcionó mejor con sus estudiantes?</dt><dd>Una línea de tiempo colaborativa: cada grupo completa un período y el resto comenta.</dd>
+    <dt>¿Qué le recomendaría a un colega que recién empieza?</dt><dd>Que arme primero el cronograma y recién después las actividades.</dd>
+   </dl>
+   <a class="btn p" href="#">Leer la entrevista completa</a>
+  </div>
+ </div>
+</section>
+
+<!-- ================= HOJA DE RUTA ================= -->
+<section class="road rv">
+ <h2>La hoja de ruta, <em>en cinco paradas</em></h2>
+ <p>La idea del mes en una imagen: los mismos cinco bloques al comienzo de cada aula para que estudiantes y docentes sepan dónde está cada cosa.</p>
+ <div class="steps">
+  <div class="step"><i>1</i>Objetivos</div>
+  <div class="step"><i>2</i>Cronograma</div>
+  <div class="step"><i>3</i>Actividades</div>
+  <div class="step"><i>4</i>Evaluación</div>
+  <div class="step"><i>5</i>Bibliografía</div>
+ </div>
+</section>
+
+<!-- ================= AGENDA ================= -->
+<section class="sect rv">
+ <div class="sh"><h2>Agenda del mes</h2></div>
+ <div class="agenda">
+  <div class="ev"><div class="date"><b>08</b><small>oct</small></div><div><h4>Reunión semestral con decanatos</h4><p>Reporte de estado de la virtualidad &middot; Sala de reuniones</p></div></div>
+  <div class="ev"><div class="date"><b>15</b><small>oct</small></div><div><h4>Taller para docentes</h4><p>Armá tu aula en cinco bloques &middot; Videollamada</p></div></div>
+  <div class="ev"><div class="date"><b>30</b><small>oct</small></div><div><h4>Cierre de aulas de cohortes terminadas</h4><p>Equipo del campus &middot; SEAD</p></div></div>
+ </div>
+</section>
+
+<!-- ================= PREGUNTA ================= -->
+<section class="ask rv">
+ <small>Pregunta del mes</small>
+ <h2>¿Qué aula de tu cátedra te gustaría mostrar?</h2>
+ <p>Contanos qué hacés distinto en tu aula. La próxima edición cuenta una experiencia de cada facultad.</p>
+ <a class="btn" href="#">Respondé este mensaje</a>
+</section>
+
+<!-- ================= EQUIPO ================= -->
+<section class="sect rv">
+ <div class="sh"><h2>Quiénes hacemos el SEAD</h2></div>
+ <p class="lead">Detrás del campus hay personas. Cada mes presentamos a una.</p>
+ <div class="team">
+  <div class="mem"><div class="av"><svg class="ic" aria-hidden="true"><use href="#i-crown"/></svg></div><h4>Dirección</h4><p>Conduce el área.</p></div>
+  <div class="mem"><div class="av"><svg class="ic" aria-hidden="true"><use href="#i-book"/></svg></div><h4>Didáctico-Pedagógica</h4><p>Acompaña el diseño de aulas y la formación docente.</p></div>
+  <div class="mem"><div class="av"><svg class="ic" aria-hidden="true"><use href="#i-gear"/></svg></div><h4>Tecnológica</h4><p>Cuida la plataforma y los respaldos.</p></div>
+  <div class="mem"><div class="av"><svg class="ic" aria-hidden="true"><use href="#i-chart"/></svg></div><h4>Programación y estadísticas</h4><p>Producen los datos y los reportes.</p></div>
+  <div class="mem"><div class="av"><svg class="ic" aria-hidden="true"><use href="#i-users"/></svg></div><h4>Asistencia técnica</h4><p>Altas, consultas y trámites.</p></div>
+ </div>
+</section>
+
+<!-- ================= PIE ================= -->
+<footer class="foot">
+ <svg class="wave" viewBox="0 0 780 34" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0 L780 0 L780 10 C640 40 520 -6 390 14 S130 36 0 8 Z" fill="#FBF7F2"/></svg>
+ <div class="brand">Campus <em>en movimiento</em></div>
+ <p>Escribinos a correo@ejemplo.edu &middot; Campus virtual &middot; ejemplo.edu</p>
+ <p>Este newsletter es una maqueta de diseño: todos los datos, nombres y programas son de ejemplo.</p>
+ <p>Universidad de ejemplo &middot; Sistema de Educación a Distancia</p><p>Diseño y maquetación: Adriana Hermosilla</p>
+</footer>
+
+</div>
+
+<script>
+(function(){
+ try{
+  var els=document.querySelectorAll('.rv');
+  if('IntersectionObserver' in window){
+   var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}})},{threshold:.12});
+   els.forEach(function(e,i){e.style.transitionDelay=(i%3)*90+'ms';io.observe(e)});
+  } else { els.forEach(function(e){e.classList.add('on')}); }
+  /* respaldo: si algo no apareció, mostrar todo */
+  setTimeout(function(){els.forEach(function(e){e.classList.add('on')})},2500);
+  /* contadores */
+  document.querySelectorAll('[data-to]').forEach(function(el){
+   var to=+el.dataset.to,t0=null,dur=1400;
+   function f(ts){if(!t0)t0=ts;var p=Math.min(1,(ts-t0)/dur),v=Math.round(to*(1-Math.pow(1-p,3)));el.textContent=v.toLocaleString('es-AR');if(p<1)requestAnimationFrame(f)}
+   if(!window.NOANIM&&!window.matchMedia('(prefers-reduced-motion: reduce)').matches)requestAnimationFrame(f);
+  });
+ }catch(e){}
+})();
+</script>
+</body>
+</html>
