@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Portfolio de Adriana Hermosilla | Historia y tecnología educativa</title>
+<title>Adriana Hermosilla | Tecnóloga Educativa</title>
 <meta name="description" content="Portfolio de Adriana Hermosilla, profesora universitaria de Historia y especialista en Tecnología Educativa. Aulas virtuales, cursos y recursos en Canva, Genially y Padlet.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://adrianahermosilla.github.io/">
-<meta property="og:title" content="Portfolio de Adriana Hermosilla">
-<meta property="og:description" content="Profesora universitaria de Historia y especialista en Tecnología Educativa. Diseño aulas virtuales, cursos y recursos para universidades, institutos y el sistema educativo.">
+<meta property="og:title" content="Adriana Hermosilla | Tecnóloga Educativa">
+<meta property="og:description" content="Ayudo a universidades, institutos y equipos docentes a enseñar mejor con tecnología.">
 <meta property="og:image" content="https://adrianahermosilla.github.io/portada-linkedin.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="627">
@@ -70,6 +70,14 @@ svg.icono{width:1.3em;height:1.3em;fill:none;stroke:currentColor;stroke-width:2;
 .gigante{display:block;font-weight:800;font-variation-settings:"wdth" 75;font-size:clamp(1.9rem,3.4vw,3.2rem);line-height:1;letter-spacing:.01em;text-transform:uppercase;overflow:hidden;padding:.08em 0 .02em;color:#bfe0e8}
 .gigante b{display:block;font-weight:inherit}
 .firma{display:block;font-family:var(--nombre);font-weight:600;font-size:clamp(2.1rem,4vw,3.8rem);line-height:1.12;letter-spacing:.11em;text-transform:uppercase;margin-top:.22em;color:#fff}
+.lema{margin:0 0 clamp(16px,2vw,26px);font-family:var(--nombre);font-size:clamp(1rem,1.7vw,1.45rem);letter-spacing:.3em;text-transform:uppercase;color:var(--zonda)}
+.frase{margin:0 0 14px;max-width:46ch;font-family:var(--display);font-weight:600;font-variation-settings:"wdth" 92;font-size:clamp(1.3rem,2.1vw,2rem);line-height:1.25;text-wrap:balance}
+.base{margin:0;max-width:52ch;color:#cfe6ec;font-size:1.08rem;line-height:1.4}
+.botones{display:flex;flex-wrap:wrap;gap:14px;margin-top:clamp(20px,2.4vw,32px)}
+.botones a{font-family:var(--display);font-weight:700;font-size:1.05rem;text-decoration:none;padding:13px 26px;border-radius:999px;border:2px solid #fff;color:#fff}
+.botones a:hover{background:#fff;color:var(--tinta)}
+.botones .principal{background:var(--zonda);border-color:var(--zonda);color:var(--tinta)}
+.botones .principal:hover{background:#fff;border-color:#fff}
 .roles{display:grid;gap:10px;margin:0;padding:0;list-style:none;max-width:46ch}
 .rol{font-family:var(--display);font-weight:700;font-variation-settings:"wdth" 90;font-size:clamp(1.05rem,1.6vw,1.5rem);line-height:1.2;padding:2px 0 2px 16px;border-left:4px solid var(--zonda)}
 .arco{position:absolute;right:var(--margen);bottom:0;width:min(23vw,330px);aspect-ratio:4/5;z-index:1}
@@ -176,6 +184,8 @@ svg.icono{width:1.3em;height:1.3em;fill:none;stroke:currentColor;stroke-width:2;
 .pieza h3{font-size:1.14rem;font-weight:600;font-variation-settings:"wdth" 92;line-height:1.2;margin:14px 4px 4px}
 .pieza:hover h3{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px}
 .pieza .meta{margin:0 4px;font-size:.95rem;color:var(--suave);line-height:1.3}
+.pieza .problema{margin:10px 4px 0;padding-top:10px;border-top:2px solid var(--zonda);font-size:1rem;line-height:1.35}
+.pieza .problema[hidden]{display:none}
 
 /* ---------- Trayectoria ---------- */
 .trayecto{position:relative;background:linear-gradient(180deg,var(--noche),var(--andes));color:#fff;padding:clamp(48px,6.5vw,100px) var(--margen)}
@@ -240,28 +250,66 @@ svg.icono{width:1.3em;height:1.3em;fill:none;stroke:currentColor;stroke-width:2;
     <a class="escribir" href="#contacto">Escribime</a>
   </nav>
   <div class="portada-cuerpo">
-    <h1 class="titulo"><span class="gigante"><b>Portfolio</b></span><span class="firma">Adriana Hermosilla</span></h1>
-    <ul class="roles">
-      <li class="rol">Especialista en Tecnología Educativa</li>
-      <li class="rol">Asesora en inteligencia artificial, gestión académica de instituciones y educación a distancia</li>
-      <li class="rol">Diseño de aulas virtuales, cursos y recursos para universidades, institutos y el sistema educativo en general</li>
-      <li class="rol">Profesora universitaria de Historia</li>
-    </ul>
+    <h1 class="titulo"><span class="firma">Adriana Hermosilla</span></h1>
+    <p class="lema">Tecnóloga Educativa</p>
+    <p class="frase">Ayudo a universidades, institutos y equipos docentes a enseñar mejor con tecnología: diseño cursos y aulas virtuales, formo docentes y asesoro en inteligencia artificial, gestión académica y educación a distancia.</p>
+    <p class="base">Profesora universitaria de Historia, con 17 años de aula en nivel medio, superior y posgrado.</p>
+    <div class="botones">
+      <a class="principal" href="https://docs.google.com/forms/d/e/1FAIpQLScMciGNU1PeO3re56WgimDOruO0D9hR_lUI5ZL94_MtFswREg/viewform" target="_blank" rel="noopener">Hacerme una consulta<span class="sr"> (se abre en una pestaña nueva)</span></a>
+      <a href="#biblioteca">Ver mis proyectos</a>
+    </div>
   </div>
   <svg class="paisaje" data-paisaje="portada" viewBox="0 0 1600 420" preserveAspectRatio="xMidYMax slice" aria-hidden="true" focusable="false"></svg>
   <div class="arco"><div class="arco-foto"><img src="adriana.jpg" alt="Retrato de Adriana Hermosilla en blanco y negro, sonriendo, con la mano en la mejilla" width="549" height="688" fetchpriority="high"></div></div>
 </header>
 
 <main id="contenido-principal">
+<section class="quien" aria-label="Quién soy">
+  <svg class="montes" data-montes viewBox="0 0 1600 420" preserveAspectRatio="xMidYMax slice" aria-hidden="true" focusable="false"></svg>
+  <svg class="racimo" data-racimo viewBox="0 0 520 440" aria-hidden="true" focusable="false"></svg>
+  <div class="hago">
+    <h2>En qué puedo ayudarte</h2>
+    <div class="grupos">
+      <div class="grupo">
+        <h3>Gestión y estrategia</h3>
+        <ul>
+          <li>Asesoro en el uso institucional de la inteligencia artificial</li>
+          <li>Acompaño la gestión académica</li>
+          <li>Coordino proyectos de educación a distancia</li>
+        </ul>
+      </div>
+      <div class="grupo">
+        <h3>Diseño y contenidos</h3>
+        <ul>
+          <li>Diseño cursos y aulas virtuales en Moodle, Canvas y otros entornos</li>
+          <li>Produzco materiales y recursos interactivos con Canva, Genially, Padlet y Educaplay</li>
+          <li>Armo tableros e informes para decidir</li>
+        </ul>
+      </div>
+      <div class="grupo">
+        <h3>Formación y acompañamiento</h3>
+        <ul>
+          <li>Formo docentes y tutores, presencial y a distancia</li>
+          <li>Acompaño equipos de contenidistas</li>
+          <li>Diagnostico y mejoro campus virtuales</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="apertura"><svg class="sello" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><use href="#logo-ah"/></svg><blockquote>Creo en una tecnología educativa que se piensa desde las personas: estudiantes que merecen aprender mejor, docentes que necesitan acompañamiento e instituciones que la sostienen con criterio pedagógico. Lo que se diseña tiene que funcionar de verdad en el aula.</blockquote>
+    <p class="detalle">Hace 17 años que enseño en nivel medio, superior y posgrado, y en ese recorrido fui pasando del aula al diseño de cursos, aulas virtuales y materiales para otros docentes. Hoy me dedico también a la gestión: asesoro a instituciones en gestión académica y educación a distancia. A ese trabajo le sumo inteligencia artificial generativa, y reviso todo lo que produce antes de que llegue a un estudiante.</p>
+  </div>
+</section>
+
 <section class="rol-uni" id="consultoria" aria-label="Asesoría y dirección">
   <div>
     <svg class="sello" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><use href="#logo-ah"/></svg><h2>Consultoría en IA y educación a distancia.</h2>
     <ul class="unis">
-      <li class="grande"><strong>Universidad Juan Agustín Maza</strong><span>Consultora del Sistema de Educación a Distancia: diagnóstico y fortalecimiento del campus virtual.</span></li>
-      <li class="grande"><strong>Universidad Católica de Córdoba</strong><span>Asesora pedagógica de contenidistas en la virtualización de carreras de grado y posgrado.</span></li>
+      <li class="grande"><strong>Universidad Juan Agustín Maza</strong><span>Consultora del Sistema de Educación a Distancia.</span></li>
+      <li class="grande"><strong>Universidad Católica de Córdoba</strong><span>Virtualización de carreras de grado y posgrado.</span></li>
       <li class="par">
-        <div><strong>Universidad Champagnat</strong><span>Cátedras virtuales, educación a distancia e integración digital.</span></div>
-        <div><strong>Universidad Autónoma de Chile</strong><span>Contenidos y tutoría en maestrías y diplomaturas.</span></div>
+        <div><strong>Universidad Champagnat</strong><span>Cátedras virtuales e integración digital.</span></div>
+        <div><strong>Universidad Autónoma de Chile</strong><span>Maestrías y diplomaturas.</span></div>
       </li>
     </ul>
   </div>
@@ -273,44 +321,7 @@ svg.icono{width:1.3em;height:1.3em;fill:none;stroke:currentColor;stroke-width:2;
   </aside>
 </section>
 
-<section class="quien" aria-label="Quién soy">
-  <svg class="montes" data-montes viewBox="0 0 1600 420" preserveAspectRatio="xMidYMax slice" aria-hidden="true" focusable="false"></svg>
-  <svg class="racimo" data-racimo viewBox="0 0 520 440" aria-hidden="true" focusable="false"></svg>
-  <div class="apertura"><svg class="sello" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><use href="#logo-ah"/></svg><blockquote>Creo en una tecnología educativa que se piensa desde las personas: estudiantes que merecen aprender mejor, docentes que necesitan acompañamiento e instituciones que la sostienen con criterio pedagógico. Lo que se diseña tiene que funcionar de verdad en el aula.</blockquote>
-    <p class="detalle">Hace 17 años que enseño en nivel medio, superior y posgrado, y desde hace años diseño cursos, aulas virtuales y recursos. Hoy me dedico también a la gestión: asesoro a instituciones en gestión académica y educación a distancia. Trabajo con herramientas digitales y con IA generativa, siempre con revisión y criterio pedagógico propios.</p>
-  </div>
-  <div class="hago">
-    <h2>Lo que aporto a un equipo de educación virtual</h2>
-    <div class="grupos">
-      <div class="grupo">
-        <h3>Estrategia y gestión</h3>
-        <ul>
-          <li>Asesoría en inteligencia artificial generativa, con revisión humana</li>
-          <li>Consultoría en gestión académica de instituciones</li>
-          <li>Dirección de proyectos educativos digitales</li>
-          <li>Gestión y coordinación de proyectos de educación a distancia</li>
-        </ul>
-      </div>
-      <div class="grupo">
-        <h3>Diseño y contenidos</h3>
-        <ul>
-          <li>Diseño instruccional y aulas virtuales en Moodle</li>
-          <li>Producción y revisión de contenidos educativos digitales</li>
-          <li>Maquetación de materiales educativos en Canva</li>
-          <li>Recursos interactivos con Canva, Genially, Padlet y Educaplay</li>
-        </ul>
-      </div>
-      <div class="grupo">
-        <h3>Formación y acompañamiento</h3>
-        <ul>
-          <li>Asesoramiento pedagógico a equipos docentes y de contenidistas</li>
-          <li>Formación de docentes y tutores, presencial y a distancia</li>
-          <li>Evaluación y diagnóstico de entornos virtuales de aprendizaje</li>
-        </ul>
-      </div>
-    </div>
-  </div>
-</section>
+
 
 <section class="archivo" id="biblioteca" aria-labelledby="t-biblioteca">
   <svg class="sello" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><use href="#logo-ah"/></svg><h2 id="t-biblioteca">Biblioteca digital</h2>
@@ -559,7 +570,7 @@ const CATEGORIAS = {
   ccss:        {txt:"Contenidos de ciencias sociales", desc:"Recursos de Historia, Geografía y Ciencias Sociales para el aula.", c1:"#4dabf7", c2:"#1864ab", ico:'<path d="M3 9l9-5 9 5M5 10v8M9.5 10v8M14.5 10v8M19 10v8M3 20h18"/>'},
   tec:         {txt:"Tecnología educativa e IA", desc:"Materiales sobre tecnología educativa, información en la web e inteligencia artificial.", c1:"#ffd43b", c2:"#e67700", ico:'<path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 16l.8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8z"/>'}
 };
-const TODO = {txt:"Todo junto", desc:"", c1:"#5c7f8c", c2:"#1B4353", ico:'<rect x="3" y="3" width="7.5" height="7.5" rx="1.5"/><rect x="13.5" y="3" width="7.5" height="7.5" rx="1.5"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="1.5"/><rect x="13.5" y="13.5" width="7.5" height="7.5" rx="1.5"/>'};
+const TODO = {txt:"Ver todo", desc:"", c1:"#5c7f8c", c2:"#1B4353", ico:'<rect x="3" y="3" width="7.5" height="7.5" rx="1.5"/><rect x="13.5" y="3" width="7.5" height="7.5" rx="1.5"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="1.5"/><rect x="13.5" y="13.5" width="7.5" height="7.5" rx="1.5"/>'};
 
 const OBRAS = [
   {t:"web", c:["multimedia","tec"], titulo:"Cima Maza 2027: catálogo de capacitación docente", meta:"Sitio web interactivo para el Sistema de Educación a Distancia", img:"w-cima-maza.jpg", url:"https://cima-maza-2027.netlify.app/"},
@@ -593,6 +604,14 @@ const OBRAS = [
   {t:"canva", c:["flyers"], titulo:"Entrevista Sala de Maestros", meta:"Pieza para redes sociales", img:"c-entrevista-sala.png", url:"https://www.canva.com/d/mK0kwrDUNW6XATE"},
   {t:"canva", c:["flyers","ccss"], titulo:"Taller Exploradores Sociales", meta:"Flyer de taller para 5.º año", img:"c-exploradores-sociales.png", url:"https://www.canva.com/d/R7BndFHkWWFshgO"}
 ];
+const DEST = {txt:"Destacados", desc:"Cinco proyectos para empezar, con el problema que busca resolver cada uno.", c1:"#ffc233", c2:"#e67700", ico:'<path d="M12 3.5l2.6 5.4 5.9.8-4.3 4.1 1.1 5.8-5.3-2.9-5.3 2.9 1.1-5.8-4.3-4.1 5.9-.8z"/>'};
+const PROBLEMAS = {
+  "Cima Maza 2027: catálogo de capacitación docente":"Para que cada docente encuentre en un solo lugar la capacitación disponible y elija su recorrido.",
+  "Campus en movimiento: newsletter de educación a distancia":"Para que las novedades de educación a distancia no se pierdan entre correos.",
+  "Especialización en IA generativa aplicada a la didáctica educativa":"Para que quien quiera inscribirse entienda qué se cursa y cómo.",
+  "Criterios para evaluar la confiabilidad de la información en internet":"Para que los estudiantes aprendan a decidir en qué fuente confiar.",
+  "Ansaldi y Giordano: preguntas y problemas":"Para analizar un texto entre todos, a partir de preguntas y no de un resumen."
+};
 const HERRAMIENTAS = {canva:"Canva", genially:"Genially", padlet:"Padlet", web:"Sitio web"};
 
 const muro = document.getElementById("muro");
@@ -626,23 +645,25 @@ OBRAS.forEach(o => {
     el("span", {class:"tab t-" + o.t}, HERRAMIENTAS[o.t]),
     el("div", {class:"carpeta"}, marco, el("h3", {}, o.titulo), el("p", {class:"meta"}, o.meta)),
     el("span", {class:"sr"}, " (se abre en una pestaña nueva)"));
+  if (PROBLEMAS[o.titulo]) { o.problema = el("p", {class:"problema"}, PROBLEMAS[o.titulo]); o.nodo.querySelector(".carpeta").append(o.problema); }
   muro.append(o.nodo);
 });
 
-const cuenta = k => k === "todo" ? OBRAS.length : OBRAS.filter(o => o.c.includes(k)).length;
+const entra = (o, k) => k === "todo" || (k === "destacados" ? !!o.problema : o.c.includes(k));
+const cuenta = k => OBRAS.filter(o => entra(o, k)).length;
 function filtrar(k){
-  OBRAS.forEach(o => { o.nodo.hidden = !(k === "todo" || o.c.includes(k)); });
+  OBRAS.forEach(o => { o.nodo.hidden = !entra(o, k); if (o.problema) o.problema.hidden = k !== "destacados"; });
   filtros.querySelectorAll("button").forEach(b => b.setAttribute("aria-pressed", b.dataset.f === k ? "true" : "false"));
-  descripcion.textContent = (k === "todo" ? TODO : CATEGORIAS[k]).desc;
+  descripcion.textContent = (k === "destacados" ? DEST : k === "todo" ? TODO : CATEGORIAS[k]).desc;
 }
-[["todo", TODO]].concat(Object.entries(CATEGORIAS)).forEach(([k, d]) => {
+[["destacados", DEST], ["todo", TODO]].concat(Object.entries(CATEGORIAS)).forEach(([k, d]) => {
   const ic = el("span", {class:"icono-app", style:"--c1:" + d.c1 + ";--c2:" + d.c2});
   ic.append(icono(d.ico), el("span", {class:"n"}, String(cuenta(k))));
   const b = el("button", {type:"button", class:"filtro", "data-f":k, "aria-pressed":"false"}, ic, el("span", {class:"nombre-f"}, d.txt));
   b.addEventListener("click", () => filtrar(k));
   filtros.append(b);
 });
-filtrar("todo");
+filtrar("destacados");
 </script>
 </body>
 </html>
