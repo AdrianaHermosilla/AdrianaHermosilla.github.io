@@ -6,25 +6,28 @@
 <title>Portfolio de Adriana Hermosilla | Historia y tecnología educativa</title>
 <meta name="description" content="Portfolio de Adriana Hermosilla, profesora universitaria de Historia y especialista en Tecnología Educativa. Aulas virtuales, cursos y recursos en Canva, Genially y Padlet.">
 <meta property="og:type" content="website">
+<meta property="og:url" content="https://adrianahermosilla.github.io/">
 <meta property="og:title" content="Portfolio de Adriana Hermosilla">
 <meta property="og:description" content="Profesora universitaria de Historia y especialista en Tecnología Educativa. Diseño aulas virtuales, cursos y recursos para universidades, institutos y el sistema educativo.">
 <meta property="og:image" content="https://adrianahermosilla.github.io/adriana.jpg">
 <meta property="og:locale" content="es_AR">
-<meta name="theme-color" content="#06222e">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1B4353">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect x='16' y='16' width='480' height='480' rx='96' fill='%231B4353' stroke='%23FFB000' stroke-width='24'/%3E%3Cpolygon points='164,132 204,132 204,205 164,286' fill='%23EEF3F4'/%3E%3Cpolygon points='164,335 204,254 204,380 164,380' fill='%23EEF3F4'/%3E%3Cpolygon points='354,322 396,380 350,380 332,344' fill='%23FFB000'/%3E%3Crect x='204' y='232' width='104' height='36' fill='%23EEF3F4'/%3E%3Crect x='308' y='132' width='40' height='248' fill='%23EEF3F4'/%3E%3Crect x='176' y='288' width='122' height='34' fill='%23FFB000'/%3E%3Cpolygon points='256,98 308,203 282,220 256,166 160,380 114,380' fill='%23FFB000'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,300..800&family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..600&display=swap" rel="stylesheet">
 <style>
 :root{
-  --noche:#06222e;
-  --andes:#0d3b4f;
-  --cielo:#1d6a7e;
+  --noche:#13313d;
+  --andes:#1B4353;
+  --cielo:#24576B;
   --zonda:#ffb000;
   --nieve:#eef3f4;
   --papel:#ffffff;
-  --tinta:#10222b;
+  --tinta:#1B4353;
   --suave:#4d636d;
-  --linea:rgba(16,34,43,.2);
+  --linea:rgba(27,67,83,.2);
   --canva:#2f7fd6;
   --genially:#d6336c;
   --padlet:#1c9a6f;
@@ -40,17 +43,23 @@ img{display:block;max-width:100%;height:auto}
 a{color:inherit}
 :focus-visible{outline:3px solid var(--zonda);outline-offset:3px}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.skip-link{position:absolute;left:-9999px;top:12px;z-index:100;background:var(--zonda);color:var(--tinta);font-family:var(--display);font-weight:700;padding:10px 18px;border-radius:999px;text-decoration:none;border:2px solid var(--tinta)}
+.skip-link:focus{left:var(--margen)}
 h1,h2,h3{font-family:var(--display);margin:0;font-weight:700}
 svg.icono{width:1.3em;height:1.3em;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
 
 /* ---------- Portada ---------- */
-.portada{position:relative;background:linear-gradient(180deg,#041a24 0%,var(--noche) 30%,var(--andes) 70%,var(--cielo) 100%);color:#fff;min-height:90svh;display:flex;flex-direction:column;overflow:hidden}
+.portada{position:relative;background:linear-gradient(180deg,#0f2a35 0%,var(--noche) 28%,var(--andes) 68%,var(--cielo) 100%);color:#fff;min-height:90svh;display:flex;flex-direction:column;overflow:hidden}
 .paisaje{position:absolute;left:0;right:0;bottom:0;width:100%;height:clamp(200px,26vw,400px);display:block;z-index:0}
-.menu{display:flex;align-items:center;justify-content:flex-end;gap:clamp(16px,3vw,40px);padding:24px var(--margen);font-family:var(--display);font-weight:500;font-size:1.05rem;position:relative;z-index:3}
+.menu{display:flex;flex-wrap:wrap;align-items:center;justify-content:flex-end;gap:clamp(14px,2.5vw,32px);padding:20px var(--margen);font-family:var(--display);font-weight:500;font-size:1.02rem;position:relative;z-index:3}
+.menu .marca-logo{margin-right:auto;display:inline-flex;align-items:center;gap:10px;border-bottom:0;padding:2px}
+.menu .marca-logo svg{width:42px;height:42px;border-radius:10px;border:2px solid var(--zonda);background:var(--andes);display:block}
+.menu .marca-logo span{font-weight:800;letter-spacing:.04em;color:#fff;font-size:1rem}
 .menu a{text-decoration:none;padding:6px 2px;border-bottom:2px solid transparent}
 .menu a:hover{border-color:var(--zonda)}
 .menu .escribir{background:var(--zonda);color:var(--tinta);padding:10px 20px;border-radius:999px;border:0;font-weight:700}
 .menu .escribir:hover{background:#fff}
+.menu-enlaces{display:contents}
 .portada-cuerpo{flex:1;display:flex;flex-direction:column;justify-content:center;padding:0 var(--margen) clamp(150px,22vw,330px);position:relative;z-index:2;max-width:calc(100% - min(33vw,470px))}
 .titulo{margin:0 0 clamp(14px,1.8vw,24px)}
 .gigante{display:block;font-weight:800;font-variation-settings:"wdth" 75;font-size:clamp(1.9rem,3.4vw,3.2rem);line-height:1;letter-spacing:.01em;text-transform:uppercase;overflow:hidden;padding:.08em 0 .02em;color:#bfe0e8}
@@ -78,6 +87,17 @@ svg.icono{width:1.3em;height:1.3em;fill:none;stroke:currentColor;stroke-width:2;
   .firma{font-size:clamp(2rem,10vw,3.6rem)}
   .arco{position:relative;right:auto;bottom:auto;width:min(66vw,360px);margin:44px 0 0 auto;margin-right:calc(var(--margen) + 18px)}
   .paisaje{height:clamp(200px,60vw,340px)}
+  .menu .marca-logo span{display:none}
+  .menu{justify-content:space-between;row-gap:6px}
+  .menu .marca-logo{margin-right:0}
+  .menu .escribir{order:2}
+  .menu-enlaces{display:flex;order:3;flex-basis:100%;flex-wrap:wrap;justify-content:space-between;gap:0 8px;font-size:.86rem}
+}
+@media (max-width:380px){
+  .menu-enlaces{font-size:.8rem;gap:0 6px}
+}
+@media (max-width:340px){
+  .menu-enlaces{display:grid;grid-template-columns:1fr 1fr;justify-content:stretch;font-size:.9rem}
 }
 
 /* ---------- Asesoría y dirección ---------- */
@@ -96,12 +116,12 @@ svg.icono{width:1.3em;height:1.3em;fill:none;stroke:currentColor;stroke-width:2;
 .especializacion p{margin:0 0 1em;font-size:1rem;line-height:1.4}
 .especializacion img{width:100%;border:2px solid var(--tinta);border-radius:6px;margin-bottom:14px}
 .especializacion .boton{display:inline-block;background:var(--tinta);color:#fff;font-family:var(--display);font-weight:600;font-size:.98rem;padding:10px 20px;border-radius:999px;text-decoration:none}
-.especializacion .boton:hover{background:var(--andes)}
+.especializacion .boton:hover{background:var(--cielo)}
 @media (max-width:900px){.rol-uni{grid-template-columns:1fr}}
 @media (max-width:520px){.unis .par{grid-template-columns:1fr}}
 
 /* ---------- Quién soy ---------- */
-.quien{position:relative;background:radial-gradient(ellipse at 15% 100%,#12586b 0%,transparent 55%),linear-gradient(160deg,var(--andes) 0%,var(--noche) 100%);color:#fff;padding:clamp(52px,6.5vw,104px) var(--margen) clamp(170px,19vw,280px);display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(36px,6vw,110px);overflow:hidden}
+.quien{position:relative;background:radial-gradient(ellipse at 15% 100%,#24576B 0%,transparent 55%),linear-gradient(160deg,var(--andes) 0%,var(--noche) 100%);color:#fff;padding:clamp(52px,6.5vw,104px) var(--margen) clamp(170px,19vw,280px);display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(36px,6vw,110px);overflow:hidden}
 .quien>*{position:relative;z-index:1}
 .racimo{position:absolute!important;z-index:0!important;left:var(--margen);bottom:clamp(12px,2vw,30px);width:clamp(190px,23vw,330px);height:auto;pointer-events:none;filter:drop-shadow(0 12px 18px rgba(0,0,0,.35))}
 .quien blockquote{margin:0;font-family:var(--texto);font-style:italic;font-weight:400;font-size:clamp(1.5rem,2.5vw,2.35rem);line-height:1.2;letter-spacing:-.005em;max-width:30ch}
@@ -162,6 +182,8 @@ svg.icono{width:1.3em;height:1.3em;fill:none;stroke:currentColor;stroke-width:2;
 .formacion h2{font-size:clamp(1.9rem,4.4vw,4rem);font-weight:800;font-variation-settings:"wdth" 75;line-height:.95;text-transform:uppercase;margin-bottom:clamp(18px,2.4vw,32px)}
 .formacion .bloque+.bloque{margin-top:clamp(36px,5vw,72px)}
 .tarjetas{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:22px}
+.tarjetas-2x2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+@media (max-width:680px){.tarjetas-2x2{grid-template-columns:1fr}}
 .tarjeta{background:#fff;border:2px solid var(--tinta);border-radius:14px;padding:18px 18px 20px;box-shadow:5px 5px 0 var(--tinta)}
 .tarjeta strong{display:inline;font-family:var(--display);font-weight:800;font-variation-settings:"wdth" 82;font-size:clamp(1.3rem,1.9vw,1.75rem);line-height:1.15;background:linear-gradient(transparent 58%,var(--zonda) 58%,var(--zonda) 92%,transparent 92%);box-decoration-break:clone;-webkit-box-decoration-break:clone}
 .tarjeta p{margin:.7em 0 0;line-height:1.45;font-size:1.02rem}
@@ -178,14 +200,37 @@ svg.icono{width:1.3em;height:1.3em;fill:none;stroke:currentColor;stroke-width:2;
 .contacto .linkedin:hover{background:#fff;color:var(--tinta)}
 .contacto .linkedin svg{width:1.6em;height:1.6em;fill:currentColor;flex:none}
 .contacto .paisaje{position:relative;margin:clamp(32px,5vw,70px) calc(-1 * var(--margen)) 0;width:calc(100% + 2 * var(--margen));height:clamp(150px,19vw,270px)}
+
+/* ---------- Botón volver arriba ---------- */
+.subir-btn{position:fixed;right:20px;bottom:20px;z-index:50;display:inline-flex;align-items:center;gap:6px;background:var(--zonda);color:var(--tinta);border:2px solid var(--tinta);box-shadow:3px 3px 0 var(--tinta);border-radius:999px;padding:10px 16px;font-family:var(--display);font-weight:700;font-size:.92rem;text-decoration:none;opacity:0;pointer-events:none;transition:opacity .2s ease,transform .15s ease}
+.subir-btn.visible{opacity:1;pointer-events:auto}
+.subir-btn:hover{transform:translate(-2px,-2px);background:#fff}
 </style>
 </head>
 <body>
 
+<a class="skip-link" href="#contenido-principal">Saltar al contenido principal</a>
+
 <header class="portada" id="inicio">
   <nav class="menu" aria-label="Principal">
-    <a href="#biblioteca">Biblioteca</a>
-    <a href="#trayectoria">Trayectoria</a>
+    <a class="marca-logo" href="#inicio" aria-label="Adriana Hermosilla — Inicio">
+      <svg viewBox="0 0 512 512" aria-hidden="true" focusable="false">
+        <polygon points="164,132 204,132 204,205 164,286" fill="#EEF3F4"/>
+        <polygon points="164,335 204,254 204,380 164,380" fill="#EEF3F4"/>
+        <polygon points="354,322 396,380 350,380 332,344" fill="#FFB000"/>
+        <rect x="204" y="232" width="104" height="36" fill="#EEF3F4"/>
+        <rect x="308" y="132" width="40" height="248" fill="#EEF3F4"/>
+        <rect x="176" y="288" width="122" height="34" fill="#FFB000"/>
+        <polygon points="256,98 308,203 282,220 256,166 160,380 114,380" fill="#FFB000"/>
+      </svg>
+      <span>AH</span>
+    </a>
+    <div class="menu-enlaces">
+      <a href="#consultoria">Consultoría</a>
+      <a href="#biblioteca">Biblioteca</a>
+      <a href="#trayectoria">Trayectoria</a>
+      <a href="#formacion">Formación</a>
+    </div>
     <a class="escribir" href="#contacto">Escribime</a>
   </nav>
   <div class="portada-cuerpo">
@@ -201,8 +246,8 @@ svg.icono{width:1.3em;height:1.3em;fill:none;stroke:currentColor;stroke-width:2;
   <div class="arco"><div class="arco-foto"><img src="adriana.jpg" alt="Retrato de Adriana Hermosilla en blanco y negro, sonriendo, con la mano en la mejilla" width="549" height="688" fetchpriority="high"></div></div>
 </header>
 
-<main>
-<section class="rol-uni" aria-label="Asesoría y dirección">
+<main id="contenido-principal">
+<section class="rol-uni" id="consultoria" aria-label="Asesoría y dirección">
   <div>
     <h2>Consultoría en IA y educación a distancia.</h2>
     <ul class="unis">
@@ -298,7 +343,7 @@ svg.icono{width:1.3em;height:1.3em;fill:none;stroke:currentColor;stroke-width:2;
   </div>
 </section>
 
-<section class="formacion" aria-label="Formación y reconocimientos">
+<section class="formacion" id="formacion" aria-label="Formación y reconocimientos">
   <div class="bloque">
     <h2>Formación</h2>
     <div class="tarjetas">
@@ -312,7 +357,7 @@ svg.icono{width:1.3em;height:1.3em;fill:none;stroke:currentColor;stroke-width:2;
   </div>
   <div class="bloque">
     <h2>Reconocimientos y comunidad</h2>
-    <div class="tarjetas">
+    <div class="tarjetas-2x2">
       <div class="tarjeta"><strong>1er Premio</strong><p>del Concurso de Innovación Educativa Desafío Educación 4.0 (Fundación Komuny, 2022), con la propuesta Escenarios digitales de innovación educativa en el nivel primario.</p></div>
       <div class="tarjeta"><strong>Expositora</strong><p>en congresos de tecnología educativa: Universidad Champagnat (2022), UNCuyo (2023) y Ministerio de Educación de la Ciudad de Buenos Aires, en el marco del programa EDUTEC (2021).</p></div>
       <div class="tarjeta"><strong>Jurado</strong><p>de siete tesinas sobre entornos virtuales de aprendizaje, Universidad de Mendoza (2025 y 2026).</p></div>
@@ -332,6 +377,8 @@ svg.icono{width:1.3em;height:1.3em;fill:none;stroke:currentColor;stroke-width:2;
   <svg class="paisaje" data-paisaje="pie" viewBox="0 0 1600 420" preserveAspectRatio="xMidYMax slice" aria-hidden="true" focusable="false"></svg>
 </footer>
 
+<a class="subir-btn" href="#inicio" id="subirBtn" aria-label="Volver al inicio">↑ Arriba</a>
+
 <script>
 /* ===== Paisaje: Andes al atardecer, sol del zonda y viñedo ===== */
 (function(){
@@ -342,8 +389,8 @@ svg.icono{width:1.3em;height:1.3em;fill:none;stroke:currentColor;stroke-width:2;
   function dibujar(svg, sol){
     let h = '<defs>' +
       '<linearGradient id="horizonte-' + sol + '" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff9d4d" stop-opacity="0"/><stop offset=".6" stop-color="#ff9d4d" stop-opacity=".32"/><stop offset="1" stop-color="#ffd59a" stop-opacity=".6"/></linearGradient>' +
-      '<linearGradient id="suelo-' + sol + '" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0d3342"/><stop offset="1" stop-color="#04151d"/></linearGradient>' +
-      '<linearGradient id="bruma-' + sol + '" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0d3342" stop-opacity=".95"/><stop offset=".55" stop-color="#0d3342" stop-opacity=".25"/><stop offset="1" stop-color="#04151d" stop-opacity=".1"/></linearGradient>' +
+      '<linearGradient id="suelo-' + sol + '" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1B4353"/><stop offset="1" stop-color="#0f2a35"/></linearGradient>' +
+      '<linearGradient id="bruma-' + sol + '" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1B4353" stop-opacity=".95"/><stop offset=".55" stop-color="#1B4353" stop-opacity=".25"/><stop offset="1" stop-color="#0f2a35" stop-opacity=".1"/></linearGradient>' +
       '</defs>';
     h += '<rect x="0" y="40" width="1600" height="260" fill="url(#horizonte-' + sol + ')"/>';
     h += '<circle cx="' + sol + '" cy="200" r="170" fill="#ffd166" opacity=".14"/>';
@@ -354,7 +401,7 @@ svg.icono{width:1.3em;height:1.3em;fill:none;stroke:currentColor;stroke-width:2;
       const x = p[0], y = p[1];
       h += '<path d="M' + (x-40) + ',' + (y+42) + ' L' + x + ',' + y + ' L' + (x+38) + ',' + (y+38) + ' L' + (x+22) + ',' + (y+31) + ' L' + (x+7) + ',' + (y+48) + ' L' + (x-10) + ',' + (y+33) + ' L' + (x-26) + ',' + (y+46) + ' Z" fill="#fff1de"/>';
     });
-    h += poli(medio, "#164a5d");
+    h += poli(medio, "#1f5366");
     h += '<rect x="0" y="300" width="1600" height="120" fill="url(#suelo-' + sol + ')"/>';
     let bandas = "", cresta = "";
     for (let k = -16; k < 16; k++) {
@@ -403,6 +450,14 @@ svg.icono{width:1.3em;height:1.3em;fill:none;stroke:currentColor;stroke-width:2;
     });
     r.innerHTML = g;
   }
+
+  /* Botón volver arriba */
+  const subirBtn = document.getElementById("subirBtn");
+  if (subirBtn) {
+    window.addEventListener("scroll", function(){
+      subirBtn.classList.toggle("visible", window.scrollY > 500);
+    }, {passive: true});
+  }
 })();
 
 /* ===== Biblioteca digital ===== */
@@ -413,7 +468,7 @@ const CATEGORIAS = {
   ccss:        {txt:"Contenidos de ciencias sociales", desc:"Recursos de Historia, Geografía y Ciencias Sociales para el aula.", c1:"#4dabf7", c2:"#1864ab", ico:'<path d="M3 9l9-5 9 5M5 10v8M9.5 10v8M14.5 10v8M19 10v8M3 20h18"/>'},
   tec:         {txt:"Tecnología educativa e IA", desc:"Materiales sobre tecnología educativa, información en la web e inteligencia artificial.", c1:"#ffd43b", c2:"#e67700", ico:'<path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 16l.8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8z"/>'}
 };
-const TODO = {txt:"Todo junto", desc:"", c1:"#5c7f8c", c2:"#1d3f4d", ico:'<rect x="3" y="3" width="7.5" height="7.5" rx="1.5"/><rect x="13.5" y="3" width="7.5" height="7.5" rx="1.5"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="1.5"/><rect x="13.5" y="13.5" width="7.5" height="7.5" rx="1.5"/>'};
+const TODO = {txt:"Todo junto", desc:"", c1:"#5c7f8c", c2:"#1B4353", ico:'<rect x="3" y="3" width="7.5" height="7.5" rx="1.5"/><rect x="13.5" y="3" width="7.5" height="7.5" rx="1.5"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="1.5"/><rect x="13.5" y="13.5" width="7.5" height="7.5" rx="1.5"/>'};
 
 const OBRAS = [
   {t:"web", c:["multimedia","tec"], titulo:"Cima Maza 2027: catálogo de capacitación docente", meta:"Sitio web interactivo para el Sistema de Educación a Distancia", img:"w-cima-maza.jpg", url:"https://cima-maza-2027.netlify.app/"},
@@ -502,4 +557,4 @@ filtrar("todo");
 </script>
 </body>
 </html>
-<!-- v3 -->
+<!-- v4 -->
