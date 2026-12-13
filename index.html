@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adriana Hermosilla | Tecnología educativa y diseño de recursos</title>
+<meta name="description" content="Profesora de Historia y especialista en Tecnología Educativa. Aulas virtuales, cursos y recursos educativos en Canva, Genially y Padlet. Mendoza, Argentina.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Adriana Hermosilla | Tecnología educativa y diseño de recursos">
+<meta property="og:description" content="Aulas virtuales, cursos y recursos educativos para universidades, institutos y el sistema educativo de Mendoza.">
+<meta property="og:image" content="https://adrianahermosilla.github.io/adriana.jpg">
+<meta property="og:locale" content="es_AR">
+<meta name="theme-color" content="#3a0e2a">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,300..800&family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --malbec:#3a0e2a;
+  --uva:#5a1b44;
+  --zonda:#ffb000;
+  --nieve:#eef0f6;
+  --papel:#ffffff;
+  --tinta:#1f1530;
+  --suave:#5d5470;
+  --linea:rgba(31,21,48,.2);
+  --canva:#2f7fd6;
+  --genially:#d6336c;
+  --padlet:#1c9a6f;
+  --display:"Bricolage Grotesque","Arial Narrow",system-ui,sans-serif;
+  --texto:"Newsreader",Georgia,"Times New Roman",serif;
+  --margen:clamp(20px,5vw,80px);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--nieve);color:var(--tinta);font-family:var(--texto);font-size:clamp(1.08rem,1vw + .8rem,1.28rem);line-height:1.6}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--zonda);outline-offset:3px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+h1,h2,h3{font-family:var(--display);margin:0;font-weight:700}
+
+/* ---------- Portada ---------- */
+.portada{position:relative;background:var(--malbec);color:#fff;min-height:100svh;display:flex;flex-direction:column;overflow:hidden}
+.menu{display:flex;align-items:center;justify-content:flex-end;gap:clamp(16px,3vw,40px);padding:24px var(--margen);font-family:var(--display);font-weight:500;font-size:1.05rem;position:relative;z-index:3}
+.menu a{text-decoration:none;padding:6px 2px;border-bottom:2px solid transparent}
+.menu a:hover{border-color:var(--zonda)}
+.menu .escribir{background:var(--zonda);color:var(--tinta);padding:10px 20px;border-radius:999px;border:0;font-weight:700}
+.menu .escribir:hover{background:#fff}
+.portada-cuerpo{flex:1;display:flex;flex-direction:column;justify-content:flex-end;padding:0 var(--margen) clamp(36px,6vw,72px);position:relative;z-index:2}
+.nombre{font-weight:800;font-variation-settings:"wdth" 75;font-size:clamp(3.4rem,12.2vw,12.5rem);line-height:.86;letter-spacing:-.025em;text-transform:uppercase;margin:0 0 clamp(20px,3vw,40px)}
+.nombre span{display:block;overflow:hidden;padding-top:.06em}
+.nombre span b{display:block;font-weight:inherit}
+.portada-texto{max-width:34ch;font-size:clamp(1.2rem,1.5vw + .7rem,1.7rem);line-height:1.35}
+.portada-texto p{margin:0 0 .6em}
+.portada-texto .lugar{font-family:var(--display);font-weight:500;font-size:1rem;color:#e9cfe0}
+.arco{position:absolute;right:var(--margen);bottom:0;width:min(33vw,500px);aspect-ratio:3/4;border-radius:999px 999px 0 0;overflow:hidden;background:var(--zonda);z-index:1}
+.arco img{width:100%;height:100%;object-fit:cover;object-position:50% 12%;filter:grayscale(1) contrast(1.18) brightness(1.05);mix-blend-mode:multiply}
+
+@media (prefers-reduced-motion:no-preference){
+  .arco{animation:subir 1.3s cubic-bezier(.2,.8,.2,1) .15s both}
+  .nombre span b{animation:entrar .9s cubic-bezier(.2,.8,.2,1) both}
+  .nombre span:nth-child(2) b{animation-delay:.12s}
+  @keyframes subir{from{clip-path:inset(100% 0 0 0)}to{clip-path:inset(0 0 0 0)}}
+  @keyframes entrar{from{transform:translateY(105%)}to{transform:none}}
+}
+@media (max-width:820px){
+  .portada{min-height:auto}
+  .portada-cuerpo{padding-bottom:0}
+  .nombre{font-size:clamp(3.2rem,19vw,8rem)}
+  .arco{position:relative;right:auto;bottom:auto;width:min(78vw,420px);margin:36px 0 0 auto;margin-right:var(--margen)}
+  .portada-texto{max-width:none}
+}
+
+/* ---------- Dirección ---------- */
+.direccion{background:var(--zonda);color:var(--tinta);padding:clamp(48px,7vw,96px) var(--margen);display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:center}
+.direccion h2{font-size:clamp(1.7rem,3.3vw,3.1rem);font-variation-settings:"wdth" 88;line-height:1.08;font-weight:700;margin-bottom:.5em}
+.direccion p{margin:0 0 1.2em;max-width:46ch}
+.direccion .boton{display:inline-block;background:var(--tinta);color:#fff;font-family:var(--display);font-weight:600;padding:14px 26px;border-radius:999px;text-decoration:none}
+.direccion .boton:hover{background:var(--malbec)}
+.direccion figure{margin:0}
+.direccion figure img{width:100%;border:3px solid var(--tinta);border-radius:6px}
+@media (max-width:820px){.direccion{grid-template-columns:1fr}}
+
+/* ---------- Quién soy ---------- */
+.quien{padding:clamp(64px,9vw,140px) var(--margen);display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(32px,6vw,110px)}
+.quien blockquote{margin:0;font-size:clamp(1.9rem,3.8vw,3.5rem);line-height:1.16;font-weight:400;letter-spacing:-.01em}
+.quien .detalle{margin-top:1.6em;max-width:52ch;color:var(--suave)}
+.hago h2{font-size:1.25rem;font-variation-settings:"wdth" 90;margin-bottom:.8em}
+.hago ul{list-style:none;margin:0;padding:0}
+.hago li{padding:12px 0;border-top:1px solid var(--linea);line-height:1.4}
+.hago li:last-child{border-bottom:1px solid var(--linea)}
+@media (max-width:820px){.quien{grid-template-columns:1fr}}
+
+/* ---------- Trabajo ---------- */
+.trabajo{padding:clamp(56px,8vw,120px) var(--margen) clamp(64px,9vw,140px);background:var(--papel)}
+.trabajo-cab{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:clamp(28px,4vw,56px)}
+.trabajo h2{font-size:clamp(3.4rem,11vw,10rem);font-weight:800;font-variation-settings:"wdth" 75;line-height:.85;letter-spacing:-.02em;text-transform:uppercase}
+.trabajo-cab p{margin:0;max-width:32ch;color:var(--suave)}
+.filtros{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:clamp(24px,3vw,40px)}
+.filtros button{font:600 1rem var(--display);background:transparent;color:var(--tinta);border:2px solid var(--tinta);border-radius:999px;padding:9px 20px;cursor:pointer;display:inline-flex;align-items:center;gap:10px}
+.filtros button:hover{background:var(--nieve)}
+.filtros button[aria-pressed="true"]{background:var(--tinta);color:#fff}
+.filtros .n{font-weight:400;opacity:.75}
+.punto{width:.7em;height:.7em;border-radius:50%;display:inline-block;flex:none}
+.p-canva{background:var(--canva)}.p-genially{background:var(--genially)}.p-padlet{background:var(--padlet)}
+.muro{column-width:270px;column-gap:22px}
+.pieza{break-inside:avoid;margin:0 0 26px;display:block;text-decoration:none;position:relative}
+.pieza[hidden]{display:none}
+.pieza .marco{border:1px solid var(--linea);border-radius:5px;overflow:hidden;background:var(--nieve);transition:transform .2s ease,box-shadow .2s ease}
+.pieza img{width:100%}
+.pieza:hover .marco,.pieza:focus-visible .marco{transform:translate(-5px,-5px);box-shadow:6px 6px 0 var(--zonda)}
+.pieza h3{font-size:1.18rem;font-weight:600;font-variation-settings:"wdth" 92;line-height:1.2;margin:12px 0 4px}
+.pieza:hover h3{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px}
+.pieza .meta{display:flex;align-items:center;gap:9px;font-size:.95rem;color:var(--suave);line-height:1.3}
+.azulejo{aspect-ratio:16/9;background:var(--malbec);color:#fff;display:flex;align-items:flex-end;padding:18px;font-family:var(--display);font-weight:800;font-variation-settings:"wdth" 75;font-size:2.2rem;line-height:.95;text-transform:uppercase}
+
+/* ---------- Trayectoria ---------- */
+.trayecto{padding:clamp(64px,9vw,140px) var(--margen);background:var(--nieve)}
+.trayecto h2{font-size:clamp(3.4rem,11vw,10rem);font-weight:800;font-variation-settings:"wdth" 75;line-height:.85;letter-spacing:-.02em;text-transform:uppercase;margin-bottom:clamp(28px,4vw,56px)}
+.fila{display:grid;grid-template-columns:minmax(5.5rem,11rem) minmax(0,1fr);gap:clamp(16px,4vw,64px);padding:clamp(20px,2.5vw,32px) 0;border-top:2px solid var(--tinta)}
+.fila:last-child{border-bottom:2px solid var(--tinta)}
+.fila .anio{font-family:var(--display);font-weight:800;font-variation-settings:"wdth" 75;font-size:clamp(2.2rem,4.4vw,4rem);line-height:.9}
+.fila ul{margin:0;padding:0;list-style:none;max-width:68ch}
+.fila li{margin-bottom:.7em;line-height:1.45}
+.fila li:last-child{margin-bottom:0}
+.fila li b{font-family:var(--display);font-weight:700;font-variation-settings:"wdth" 92}
+@media (max-width:620px){.fila{grid-template-columns:1fr;gap:8px}}
+
+/* ---------- Formación ---------- */
+.formacion{padding:clamp(56px,8vw,120px) var(--margen);background:var(--papel);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(32px,6vw,100px)}
+.formacion h2{font-size:clamp(1.8rem,3vw,2.6rem);font-variation-settings:"wdth" 85;margin-bottom:.7em}
+.formacion ul{list-style:none;margin:0;padding:0}
+.formacion li{padding:13px 0;border-top:1px solid var(--linea);line-height:1.45}
+.formacion li:last-child{border-bottom:1px solid var(--linea)}
+@media (max-width:820px){.formacion{grid-template-columns:1fr}}
+
+/* ---------- Contacto ---------- */
+.contacto{background:var(--malbec);color:#fff;padding:clamp(72px,10vw,150px) var(--margen) 40px}
+.contacto h2{font-size:clamp(4rem,17vw,17rem);font-weight:800;font-variation-settings:"wdth" 75;line-height:.82;letter-spacing:-.03em;text-transform:uppercase;margin-bottom:clamp(24px,3vw,40px)}
+.contacto p{max-width:34ch;font-size:clamp(1.2rem,1.5vw + .7rem,1.7rem);line-height:1.35;margin:0 0 1.2em}
+.contacto .correo{display:inline-block;background:var(--zonda);color:var(--tinta);font-family:var(--display);font-weight:700;font-size:clamp(1.1rem,2vw,1.6rem);padding:16px 30px;border-radius:999px;text-decoration:none;overflow-wrap:anywhere}
+.contacto .correo:hover{background:#fff}
+.pie{margin-top:clamp(56px,8vw,110px);padding-top:20px;border-top:1px solid rgba(255,255,255,.25);font-size:.95rem;color:#e9cfe0;max-width:80ch}
+</style>
+</head>
+<body>
+
+<header class="portada" id="inicio">
+  <nav class="menu" aria-label="Principal">
+    <a href="#trabajo">Trabajo</a>
+    <a href="#trayectoria">Trayectoria</a>
+    <a class="escribir" href="mailto:adrih1983@gmail.com">Escribime</a>
+  </nav>
+  <div class="portada-cuerpo">
+    <h1 class="nombre"><span><b>Adriana</b></span><span><b>Hermosilla</b></span></h1>
+    <div class="portada-texto">
+      <p>Profesora de Historia y especialista en Tecnología Educativa.</p>
+      <p>Diseño aulas virtuales, cursos y recursos para universidades, institutos y el sistema educativo de Mendoza.</p>
+      <p class="lugar">Mendoza, Argentina</p>
+    </div>
+  </div>
+  <div class="arco"><img src="adriana.jpg" alt="Retrato de Adriana Hermosilla en blanco y negro, sonriendo, con la mano en la mejilla" width="549" height="688" fetchpriority="high"></div>
+</header>
+
+<main>
+<section class="direccion" aria-labelledby="t-direccion">
+  <div>
+    <h2 id="t-direccion">Dirijo la Especialización Docente de Nivel Superior en Inteligencia Artificial Generativa Aplicada a la Didáctica Educativa.</h2>
+    <p>Se dicta en el ISFDyT 9-030 Del Bicentenario, en Mendoza. La próxima cohorte es 2027-2028.</p>
+    <a class="boton" href="https://www.canva.com/d/14TxxNXok6MLsSG" target="_blank" rel="noopener">Ver cómo es la cursada<span class="sr"> (se abre en una pestaña nueva)</span></a>
+  </div>
+  <figure><img src="c-especializacion-ia.png" alt="Portada de la presentación de la Especialización en IA Generativa Aplicada a la Didáctica Educativa, cohorte 2027-2028" width="596" height="336" loading="lazy"></figure>
+</section>
+
+<section class="quien" aria-label="Quién soy">
+  <div>
+    <blockquote>Me interesa que la tecnología sirva para enseñar mejor y que lo que se diseña se pueda usar de verdad en el aula.</blockquote>
+    <p class="detalle">Hace 16 años que enseño en nivel medio, superior y posgrado, y desde hace años diseño cursos, aulas virtuales y recursos. Trabajo con herramientas digitales y con IA generativa, siempre con revisión y criterio pedagógico propios.</p>
+  </div>
+  <div class="hago">
+    <h2>Lo que aporto a un equipo de educación virtual</h2>
+    <ul>
+      <li>Diseño instruccional y aulas virtuales en Moodle</li>
+      <li>Producción y revisión de contenidos educativos digitales</li>
+      <li>Asesoramiento pedagógico a equipos docentes y de contenidistas</li>
+      <li>Formación de docentes y tutores, presencial y a distancia</li>
+      <li>Gestión y coordinación de proyectos de educación a distancia</li>
+      <li>Evaluación y diagnóstico de entornos virtuales de aprendizaje</li>
+      <li>Recursos interactivos con Canva, Genially, Padlet y Educaplay</li>
+      <li>IA generativa con revisión humana</li>
+    </ul>
+  </div>
+</section>
+
+<section class="trabajo" id="trabajo" aria-labelledby="t-trabajo">
+  <div class="trabajo-cab">
+    <h2 id="t-trabajo">Trabajo</h2>
+    <p id="conteo"></p>
+  </div>
+  <div class="filtros" role="group" aria-label="Filtrar por herramienta" id="filtros"></div>
+  <div class="muro" id="muro"></div>
+  <noscript><p>Para ver los trabajos hace falta activar JavaScript en el navegador.</p></noscript>
+</section>
+
+<section class="trayecto" id="trayectoria" aria-labelledby="t-trayecto">
+  <h2 id="t-trayecto">Trayectoria</h2>
+  <div class="fila">
+    <div class="anio">2026</div>
+    <ul>
+      <li><b>Universidad Champagnat.</b> Coordino el área de acompañamiento, seguimiento e implementación de cátedras virtuales, educación a distancia e integración digital.</li>
+      <li><b>Universidad Juan Agustín Maza.</b> Desde octubre asesoro, como consultora externa, al Sistema de Educación a Distancia (SEAD) en el diagnóstico y el fortalecimiento del campus virtual: plan de trabajo, reportes por facultad y carrera, plantillas y newsletter institucional.</li>
+    </ul>
+  </div>
+  <div class="fila">
+    <div class="anio">2024</div>
+    <ul>
+      <li><b>IPAP, DGE Mendoza.</b> Asesora tecno-pedagógica en el proyecto de profesionalización del agente público, financiado por CFI.</li>
+      <li><b>Universidad Católica de Córdoba.</b> Asesora pedagógica de contenidistas en la virtualización de Derecho y de la Maestría en Dirección de Operaciones.</li>
+      <li><b>Creativos Digitales, Córdoba.</b> Diseñadora de contenidos y formadora de formadores para instituciones de Latinoamérica.</li>
+      <li><b>UNCuyo.</b> Docente de la Diplomatura de Posgrado en Tecnologías de la Información para la Gestión Administrativa de Centros Educativos (2024 a 2026).</li>
+    </ul>
+  </div>
+  <div class="fila">
+    <div class="anio">2021</div>
+    <ul>
+      <li><b>Programa EDUTEC, DGE Mendoza.</b> Asesora pedagógica hasta enero de 2024: contenidos, cursos y capacitaciones presenciales, híbridas y a distancia para los niveles inicial, primario y secundario.</li>
+      <li><b>ISFDyT 9-030 Del Bicentenario.</b> Coordino el postítulo Diseño de prácticas de enseñanza en entornos híbridos, de 220 horas (desde 2022), y enseño Historia Argentina y Formación Ética y Ciudadana (desde 2019).</li>
+    </ul>
+  </div>
+  <div class="fila">
+    <div class="anio">2017</div>
+    <ul>
+      <li><b>Universidad Juan Agustín Maza.</b> Contenidista y maquetadora en Moodle de la Licenciatura en Comunicación Social a distancia (2017 a 2018) y adjunta de Historia del Arte I en la Licenciatura en Realización Audiovisual (2020 a 2023).</li>
+      <li><b>Universidad Autónoma de Chile.</b> Contenidos y tutoría de una diplomatura en mediación lectora para la primera infancia y de un magíster en didáctica de la lengua y la literatura.</li>
+    </ul>
+  </div>
+  <div class="fila">
+    <div class="anio">2014</div>
+    <ul>
+      <li><b>Departamento de Aplicación Docente, UNCuyo.</b> Profesora de Historia, y Jefa de Orientación del Bachiller en Ciencias Sociales y Humanidades desde 2023.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="formacion" aria-label="Formación y reconocimientos">
+  <div>
+    <h2>Formación</h2>
+    <ul>
+      <li>Maestranda en Tecnología Educativa y Competencias Digitales, Universidad Internacional de la Rioja (UNIR)</li>
+      <li>Especialista en Tecnología Educativa, Universidad de Buenos Aires</li>
+      <li>Especialista docente de Nivel Superior en Educación y TIC, Ministerio de Educación de la Nación</li>
+      <li>Diplomada en docencia y gestión de las modalidades del sistema educativo, Universidad Nacional de Cuyo</li>
+      <li>Diplomada universitaria en gestión de las instituciones educativas, Universidad Nacional de Cuyo</li>
+      <li>Profesora de Grado Universitario en Historia, Universidad Nacional de Cuyo</li>
+    </ul>
+  </div>
+  <div>
+    <h2>Reconocimientos y comunidad</h2>
+    <ul>
+      <li>1er Premio del Concurso de Innovación Educativa Desafío Educación 4.0 (Fundación Komuny, 2022), con la propuesta Escenarios digitales de innovación educativa en el nivel primario</li>
+      <li>Expositora en congresos de tecnología educativa: Universidad Champagnat (2022), UNCuyo (2023) y Ministerio de Educación de la Ciudad de Buenos Aires, en el marco del programa EDUTEC (2021)</li>
+      <li>Jurado de siete tesinas sobre entornos virtuales de aprendizaje, Universidad de Mendoza (2025 y 2026)</li>
+      <li>Investigadora en formación en proyectos de educación digital y redes sociales (UNCuyo) y directora de un proyecto sobre mediación pedagógica en entornos virtuales en el ISFDyT 9-030 (2020)</li>
+    </ul>
+  </div>
+</section>
+</main>
+
+<footer class="contacto" id="contacto">
+  <h2>Escribime</h2>
+  <p>Si algo de lo que viste te sirve para tu proyecto, contame qué necesitás.</p>
+  <a class="correo" href="mailto:adrih1983@gmail.com">adrih1983@gmail.com</a>
+  <div class="pie">Adriana Hermosilla, Mendoza, Argentina. Canva, Genially, Padlet, Moodle, Educaplay e IA generativa con revisión humana.</div>
+</footer>
+
+<script>
+const OBRAS = [
+  // Canva
+  {t:"canva", titulo:"Mi PLE docente", meta:"Presentación de 11 páginas", img:"c-ple.png", url:"https://www.canva.com/d/7rk3k5RdWHUJwsj"},
+  {t:"canva", titulo:"Especialización en IA generativa aplicada a la didáctica educativa", meta:"Presentación de 10 páginas", img:"c-especializacion-ia.png", url:"https://www.canva.com/d/14TxxNXok6MLsSG"},
+  {t:"canva", titulo:"Conversatorio IA y didáctica", meta:"Presentación de 8 páginas", img:"c-conversatorio.png", url:"https://www.canva.com/d/6ECtx70ZnJBjTe_"},
+  {t:"canva", titulo:"IA e HCP: Historia de las Configuraciones Políticas", meta:"Presentación de 27 páginas", img:"c-ia-configuraciones.png", url:"https://www.canva.com/d/XJasBF94IbAB0Vs"},
+  {t:"canva", titulo:"IA y didáctica de la Historia", meta:"Presentación de 2 páginas", img:"c-ia-historia.png", url:"https://www.canva.com/d/envtgJyJ1aQB_yq"},
+  {t:"canva", titulo:"Geografía de Argentina", meta:"Presentación de 12 páginas", img:null, url:"https://www.canva.com/d/uyan8ODVylf6gwF"},
+  {t:"canva", titulo:"Orientación en Ciencias Sociales y Humanidades", meta:"Diseño de 1 página", img:"c-orientacion-2026.png", url:"https://www.canva.com/d/v7dyaMRJ_e0CKGr"},
+  {t:"canva", titulo:"Gaceta del Bicentenario", meta:"Serie de 9 placas para Instagram", img:"c-gaceta.png", url:"https://www.canva.com/d/6p999QeDVS52aBY"},
+  {t:"canva", titulo:"Entrevista Sala de Maestros", meta:"Pieza para redes sociales", img:"c-entrevista-sala.png", url:"https://www.canva.com/d/mK0kwrDUNW6XATE"},
+  {t:"canva", titulo:"Búsqueda, selección y evaluación de información en la web", meta:"Módulo I, clase I, de 9 páginas", img:"c-modulo-1-busqueda-web.png", url:"https://www.canva.com/d/hXrzmB2Ocue-8Tc"},
+  {t:"canva", titulo:"Taller Exploradores Sociales", meta:"Flyer de taller para 5.º año", img:"c-exploradores-sociales.png", url:"https://www.canva.com/d/R7BndFHkWWFshgO"},
+  {t:"canva", titulo:"Presentación TIGACE, módulo 1", meta:"Presentación de 2 páginas", img:"c-tigace.png", url:"https://www.canva.com/d/CT9yTMFAYoAVm9m"},
+  {t:"canva", titulo:"Criterios para evaluar la confiabilidad de la información en internet", meta:"Presentación de 8 páginas", img:"c-criterios.png", url:"https://www.canva.com/d/Wda-VVBH6LfYjBT"},
+  {t:"canva", titulo:"Orientación en Humanidades y Ciencias Sociales, reunión de área", meta:"Presentación de 11 páginas", img:"c-orientacion.png", url:"https://www.canva.com/d/yYsgotNXOlf67NB"},
+  {t:"canva", titulo:"Historia Argentina I", meta:"Presentación de 19 páginas", img:"c-historia-argentina-1.png", url:"https://www.canva.com/d/pOtav0uJseB2rHd"},
+  {t:"canva", titulo:"Nuevas tecnologías, viejas problemáticas: ciberbullying", meta:"Presentación de 9 páginas", img:"c-ciberbullying.png", url:"https://www.canva.com/d/iUbAGlPprsgQkSs"},
+  // Genially
+  {t:"genially", titulo:"Portfolio MUTECD", meta:"Interactivo", img:"g-6af276a6341e78519595abda.png", url:"https://view.genially.com/6af276a6341e78519595abda"},
+  {t:"genially", titulo:"Mi PLE docente: estrategia y herramientas digitales", meta:"Interactivo", img:"g-6b062260efa172f633575e8e.png", url:"https://view.genially.com/6b062260efa172f633575e8e"},
+  {t:"genially", titulo:"Misión GEI: la expedición de los 120 minutos", meta:"Interactivo", img:"g-6afbea72be1c026bd1a635f2.png", url:"https://view.genially.com/6afbea72be1c026bd1a635f2"},
+  {t:"genially", titulo:"Ejemplos de IA", meta:"Interactivo", img:"g-6494fbcf5c024600117738a4.png", url:"https://view.genially.com/6494fbcf5c024600117738a4"},
+  {t:"genially", titulo:"Cronograma de Historia del Arte I", meta:"Interactivo", img:"g-5eb8c408dbf4150d7216e22e.png", url:"https://view.genially.com/5eb8c408dbf4150d7216e22e"},
+  {t:"genially", titulo:"Enseñanza híbrida", meta:"Interactivo", img:"g-647798e4119e9d0017dac3b5.png", url:"https://view.genially.com/647798e4119e9d0017dac3b5"},
+  {t:"genially", titulo:"Actualización académica: presentación", meta:"Interactivo", img:"g-6443009e3635100013d64ddb.jpg", url:"https://view.genially.com/6443009e3635100013d64ddb"},
+  {t:"genially", titulo:"Abordajes historiográficos, Historia Americana II", meta:"Interactivo", img:"g-5efe8404ed6b750d6b5e8925.png", url:"https://view.genially.com/5efe8404ed6b750d6b5e8925"},
+  {t:"genially", titulo:"Neolítico", meta:"Interactivo", img:"g-6621bab21c5ea10014a436e5.png", url:"https://view.genially.com/6621bab21c5ea10014a436e5"},
+  {t:"genially", titulo:"Infografía de Historia Argentina I", meta:"Interactivo", img:"g-5ebee9fd24b5f50d9a570ec7.png", url:"https://view.genially.com/5ebee9fd24b5f50d9a570ec7"},
+  {t:"genially", titulo:"Producciones: infografías", meta:"Interactivo", img:"g-6494ed5f8b166800102329bc.jpg", url:"https://view.genially.com/6494ed5f8b166800102329bc"},
+  {t:"genially", titulo:"Líneas de acción EDUTEC", meta:"Interactivo", img:"g-6307ba2ffcd4090018bf7dbc.jpg", url:"https://view.genially.com/6307ba2ffcd4090018bf7dbc"},
+  {t:"genially", titulo:"Enseñanza virtual y manejo de herramientas TIC", meta:"Interactivo", img:"g-6230e18f800f2e00183fe98b.jpg", url:"https://view.genially.com/6230e18f800f2e00183fe98b"},
+  {t:"genially", titulo:"Cronograma 2021 de Historia del Arte I", meta:"Interactivo", img:"g-604e27e01c24db0d01bcd890.png", url:"https://view.genially.com/604e27e01c24db0d01bcd890"},
+  {t:"genially", titulo:"Construcción del Estado-Nación en América Latina", meta:"Interactivo", img:"g-5edda363b0d1a30d96e9eda0.png", url:"https://view.genially.com/5edda363b0d1a30d96e9eda0"},
+  {t:"genially", titulo:"Mendoza: la geografía hoy", meta:"Interactivo", img:"g-5ee0f5191eeead0d96d19e77.png", url:"https://view.genially.com/5ee0f5191eeead0d96d19e77"},
+  // Padlet
+  {t:"padlet", titulo:"Trabajo final: diseño de escenarios digitales", meta:"Muro colaborativo", img:"p-trabajo-final.jpg", url:"https://padlet.com/adrih1983/trabajo-final-ohyra3iy492a3adf"},
+  {t:"padlet", titulo:"Ciclo Radical: juegos de Educaplay", meta:"Muro colaborativo", img:"p-ciclo-radical.jpg", url:"https://padlet.com/adrih1983/ciclo-radical-juiux9pmbi3ieu8i"},
+  {t:"padlet", titulo:"Síntesis de Hobbes y Locke, 5.º año", meta:"Muro del Departamento de Aplicación Docente", img:"p-hobbes-locke.jpg", url:"https://padlet.com/adrih1983/sintesis-de-hobbes-y-locke-cfwljof5gqnmnugt"},
+  {t:"padlet", titulo:"Ansaldi y Giordano: preguntas y problemas", meta:"Corcho virtual para el análisis de un texto", img:"p-ansaldi-giordano.jpg", url:"https://padlet.com/adrih1983/ansaldi-y-giordano-preguntas-y-problemas-4pdibhs42sh4rp0z"}
+];
+const HERRAMIENTAS = {canva:"Canva", genially:"Genially", padlet:"Padlet"};
+
+const muro = document.getElementById("muro");
+const filtros = document.getElementById("filtros");
+const conteo = document.getElementById("conteo");
+
+function el(tag, attrs, ...hijos){
+  const e = document.createElement(tag);
+  for (const k in (attrs||{})) {
+    if (k === "class") e.className = attrs[k]; else e.setAttribute(k, attrs[k]);
+  }
+  hijos.forEach(h => e.append(h));
+  return e;
+}
+
+OBRAS.forEach(o => {
+  const marco = el("div", {class:"marco"});
+  if (o.img) {
+    marco.append(el("img", {src:o.img, alt:"Vista previa de "+o.titulo, loading:"lazy"}));
+  } else {
+    marco.append(el("div", {class:"azulejo"}, o.titulo));
+  }
+  const meta = el("div", {class:"meta"}, el("span", {class:"punto p-"+o.t, "aria-hidden":"true"}), el("span", {}, HERRAMIENTAS[o.t]+". "+o.meta));
+  const a = el("a", {class:"pieza", href:o.url, target:"_blank", rel:"noopener", "data-t":o.t},
+    marco, el("h3", {}, o.titulo), meta, el("span", {class:"sr"}, " (se abre en una pestaña nueva)"));
+  o.nodo = a;
+  muro.append(a);
+});
+
+const cuenta = t => t === "todo" ? OBRAS.length : OBRAS.filter(o => o.t === t).length;
+conteo.textContent = OBRAS.length + " trabajos: " + cuenta("canva") + " en Canva, " + cuenta("genially") + " en Genially y " + cuenta("padlet") + " en Padlet.";
+
+function filtrar(t){
+  OBRAS.forEach(o => { o.nodo.hidden = !(t === "todo" || o.t === t); });
+  filtros.querySelectorAll("button").forEach(b => b.setAttribute("aria-pressed", b.dataset.f === t ? "true" : "false"));
+}
+[["todo","Todo"],["canva","Canva"],["genially","Genially"],["padlet","Padlet"]].forEach(([k,txt]) => {
+  const b = el("button", {type:"button", "data-f":k, "aria-pressed": k === "todo" ? "true" : "false"});
+  if (k !== "todo") b.append(el("span", {class:"punto p-"+k, "aria-hidden":"true"}));
+  b.append(txt, el("span", {class:"n"}, String(cuenta(k))));
+  b.addEventListener("click", () => filtrar(k));
+  filtros.append(b);
+});
+</script>
+</body>
+</html>
