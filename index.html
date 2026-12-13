@@ -18,7 +18,7 @@
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect x='16' y='16' width='480' height='480' rx='96' fill='%231B4353' stroke='%23FFB000' stroke-width='24'/%3E%3Cpolygon points='164,132 204,132 204,205 164,286' fill='%23EEF3F4'/%3E%3Cpolygon points='164,335 204,254 204,380 164,380' fill='%23EEF3F4'/%3E%3Cpolygon points='354,322 396,380 350,380 332,344' fill='%23FFB000'/%3E%3Crect x='204' y='232' width='104' height='36' fill='%23EEF3F4'/%3E%3Crect x='308' y='132' width='40' height='248' fill='%23EEF3F4'/%3E%3Crect x='176' y='288' width='122' height='34' fill='%23FFB000'/%3E%3Cpolygon points='256,98 308,203 282,220 256,166 160,380 114,380' fill='%23FFB000'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,300..800&family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,300..800&family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..600&family=Jost:wght@400;600&display=swap" rel="stylesheet">
 <style>
 :root{
   --noche:#13313d;
@@ -35,6 +35,7 @@
   --padlet:#1c9a6f;
   --web:#e8590c;
   --display:"Bricolage Grotesque","Arial Narrow",system-ui,sans-serif;
+  --nombre:"Jost","Century Gothic",sans-serif;
   --texto:"Newsreader",Georgia,"Times New Roman",serif;
   --margen:clamp(20px,5vw,80px);
 }
@@ -58,20 +59,20 @@ svg.icono{width:1.3em;height:1.3em;fill:none;stroke:currentColor;stroke-width:2;
 .menu{display:flex;flex-wrap:wrap;align-items:center;justify-content:flex-end;gap:clamp(14px,2.5vw,32px);padding:20px var(--margen);font-family:var(--display);font-weight:500;font-size:1.02rem;position:relative;z-index:3}
 .menu .marca-logo{margin-right:auto;display:inline-flex;align-items:center;gap:10px;border-bottom:0;padding:2px}
 .menu .marca-logo svg{width:88px;height:88px;border-radius:22px;border:2px solid var(--zonda);background:var(--andes);display:block}
-.menu .marca-logo span{font-weight:800;letter-spacing:.04em;color:#fff;font-size:1.7rem}
+.menu .marca-logo span{display:block;font-family:var(--nombre);font-weight:600;font-size:1.05rem;line-height:1.25;letter-spacing:.12em;text-transform:uppercase;color:#fff;border-left:3px solid var(--zonda);padding-left:12px}
 .menu a{text-decoration:none;padding:6px 2px;border-bottom:2px solid transparent}
 .menu a:hover{border-color:var(--zonda)}
 .menu .escribir{background:var(--zonda);color:var(--tinta);padding:10px 20px;border-radius:999px;border:0;font-weight:700}
 .menu .escribir:hover{background:#fff}
 .menu-enlaces{display:contents}
-.portada-cuerpo{flex:1;display:flex;flex-direction:column;justify-content:center;padding:0 var(--margen) clamp(150px,22vw,330px);position:relative;z-index:2;max-width:calc(100% - min(33vw,470px))}
+.portada-cuerpo{flex:1;display:flex;flex-direction:column;justify-content:center;padding:0 var(--margen) clamp(150px,22vw,330px);position:relative;z-index:2;max-width:calc(100% - min(27vw,380px))}
 .titulo{margin:0 0 clamp(14px,1.8vw,24px)}
 .gigante{display:block;font-weight:800;font-variation-settings:"wdth" 75;font-size:clamp(1.9rem,3.4vw,3.2rem);line-height:1;letter-spacing:.01em;text-transform:uppercase;overflow:hidden;padding:.08em 0 .02em;color:#bfe0e8}
 .gigante b{display:block;font-weight:inherit}
-.firma{display:block;font-family:var(--display);font-weight:800;font-variation-settings:"wdth" 82;font-size:clamp(2.2rem,4.8vw,4.6rem);line-height:1;letter-spacing:.005em;margin-top:.12em;color:#fff}
+.firma{display:block;font-family:var(--nombre);font-weight:600;font-size:clamp(2.1rem,4vw,3.8rem);line-height:1.12;letter-spacing:.11em;text-transform:uppercase;margin-top:.22em;color:#fff}
 .roles{display:grid;gap:10px;margin:0;padding:0;list-style:none;max-width:46ch}
 .rol{font-family:var(--display);font-weight:700;font-variation-settings:"wdth" 90;font-size:clamp(1.05rem,1.6vw,1.5rem);line-height:1.2;padding:2px 0 2px 16px;border-left:4px solid var(--zonda)}
-.arco{position:absolute;right:var(--margen);bottom:0;width:min(30vw,440px);aspect-ratio:4/5;z-index:1}
+.arco{position:absolute;right:var(--margen);bottom:0;width:min(23vw,330px);aspect-ratio:4/5;z-index:1}
 .arco::before{content:"";position:absolute;inset:0;transform:translate(-18px,-18px);border:3px solid var(--zonda);border-bottom:0;border-radius:999px 999px 0 0}
 .arco-foto{position:relative;width:100%;height:100%;border-radius:999px 999px 0 0;overflow:hidden;background:#111}
 .arco-foto img{width:100%;height:100%;object-fit:cover;object-position:50% 15%;filter:grayscale(1) contrast(1.05)}
@@ -88,8 +89,8 @@ svg.icono{width:1.3em;height:1.3em;fill:none;stroke:currentColor;stroke-width:2;
   .portada{min-height:auto}
   .portada-cuerpo{max-width:none;padding-bottom:0}
   .gigante{font-size:clamp(1.8rem,8vw,3rem)}
-  .firma{font-size:clamp(2rem,10vw,3.6rem)}
-  .arco{position:relative;right:auto;bottom:auto;width:min(66vw,360px);margin:44px 0 0 auto;margin-right:calc(var(--margen) + 18px)}
+  .firma{font-size:clamp(1.75rem,8.4vw,3.2rem);letter-spacing:.09em}
+  .arco{position:relative;right:auto;bottom:auto;width:min(50vw,270px);margin:44px 0 0 auto;margin-right:calc(var(--margen) + 18px)}
   .paisaje{height:clamp(200px,60vw,340px)}
   .menu .marca-logo span{display:none}
   .menu .marca-logo svg{width:68px;height:68px}
@@ -223,7 +224,7 @@ svg.icono{width:1.3em;height:1.3em;fill:none;stroke:currentColor;stroke-width:2;
 <header class="portada" id="inicio">
   <nav class="menu" aria-label="Principal">
     <a class="marca-logo" href="#inicio" aria-label="Adriana Hermosilla — Inicio"><svg viewBox="0 0 512 512" aria-hidden="true" focusable="false"><use href="#logo-ah"/></svg>
-      <span>AH</span>
+      <span>Adriana<br>Hermosilla</span>
     </a>
     <div class="menu-enlaces">
       <a href="#consultoria">Consultoría</a>
