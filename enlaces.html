@@ -9,7 +9,7 @@
 <meta property="og:url" content="https://adrianahermosilla.github.io/enlaces">
 <meta property="og:title" content="Adriana Hermosilla | Tecnóloga Educativa">
 <meta property="og:description" content="Portfolio, redes y formulario de consultas.">
-<meta property="og:image" content="https://adrianahermosilla.github.io/portada-linkedin.jpg">
+<meta property="og:image" content="https://adrianahermosilla.github.io/foto-enlaces.jpg">
 <meta name="theme-color" content="#1B4353">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect x='16' y='16' width='480' height='480' rx='96' fill='%231B4353' stroke='%23FFB000' stroke-width='24'/%3E%3Cpolygon points='354,322 396,380 350,380 332,344' fill='%23FFB000'/%3E%3Crect x='204' y='232' width='104' height='36' fill='%23EEF3F4'/%3E%3Crect x='164' y='132' width='40' height='248' fill='%23EEF3F4'/%3E%3Crect x='308' y='132' width='40' height='248' fill='%23EEF3F4'/%3E%3Crect x='176' y='288' width='122' height='34' fill='%23FFB000'/%3E%3Cpolygon points='256,98 308,203 282,220 256,166 160,380 114,380' fill='%23FFB000'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -21,10 +21,13 @@
 html{-webkit-text-size-adjust:100%}
 body{margin:0;min-height:100svh;background:linear-gradient(180deg,var(--noche),var(--petroleo) 60%,#24576B);color:#fff;font:1.12rem/1.45 "Newsreader",Georgia,serif;display:flex;justify-content:center;padding:40px 20px 48px}
 main{width:100%;max-width:440px;text-align:center}
-.foto{width:128px;height:128px;border-radius:50%;object-fit:cover;object-position:50% 22%;border:3px solid var(--ambar);display:block;margin:0 auto 20px}
-h1{font-family:"Jost","Century Gothic",sans-serif;font-weight:600;font-size:clamp(1.45rem,7vw,1.85rem);letter-spacing:.11em;text-transform:uppercase;line-height:1.2;margin:0}
-.rol{font-family:"Jost","Century Gothic",sans-serif;font-size:.82rem;letter-spacing:.28em;text-transform:uppercase;color:var(--ambar);margin:10px 0 0}
-.frase{margin:18px auto 30px;max-width:34ch;color:#dcebef}
+.foto{width:160px;height:160px;border-radius:50%;object-fit:cover;border:3px solid var(--ambar);display:block;margin:0 auto 26px}
+.logotipo{display:flex;align-items:center;justify-content:center;gap:16px;text-align:left}
+.logotipo svg{width:clamp(62px,19vw,92px);flex:none}
+.logotipo div{border-left:3px solid var(--ambar);padding-left:16px}
+h1{font-family:"Jost","Century Gothic",sans-serif;font-weight:600;font-size:clamp(1.2rem,6.2vw,1.7rem);letter-spacing:.11em;text-transform:uppercase;line-height:1.2;margin:0}
+.rol{font-family:"Jost","Century Gothic",sans-serif;font-size:clamp(.6rem,2.9vw,.72rem);letter-spacing:.24em;text-transform:uppercase;color:var(--ambar);margin:8px 0 0}
+.frase{margin:22px auto 30px;color:#fff;font-family:"Bricolage Grotesque","Segoe UI",sans-serif;font-weight:500;font-size:clamp(.92rem,4.2vw,1.06rem);line-height:1.55}
 ul{list-style:none;margin:0;padding:0;display:grid;gap:16px}
 a{display:block;text-decoration:none;font-family:"Bricolage Grotesque","Segoe UI",sans-serif;font-weight:700;font-size:1.12rem;line-height:1.25;padding:16px 18px;border-radius:12px;border:2px solid var(--noche);background:var(--hielo);color:var(--petroleo);box-shadow:5px 5px 0 rgba(0,0,0,.35);transition:transform .15s ease,box-shadow .15s ease}
 a small{display:block;font-family:"Newsreader",Georgia,serif;font-weight:400;font-size:.95rem;margin-top:3px}
@@ -37,12 +40,14 @@ a.principal:hover{box-shadow:8px 8px 0 #fff}
 </head>
 <body>
 <main>
-  <img class="foto" src="adriana.jpg" alt="Retrato de Adriana Hermosilla" width="128" height="128">
-  <h1>Adriana Hermosilla</h1>
-  <p class="rol">Tecnóloga Educativa</p>
-  <p class="frase">Aulas virtuales, formación docente e inteligencia artificial aplicada a la enseñanza.</p>
+  <img class="foto" src="foto-enlaces.jpg" alt="Retrato de Adriana Hermosilla" width="160" height="160">
+  <div class="logotipo">
+    <svg viewBox="114 98 282 282" aria-hidden="true"> <polygon points="164,132 204,132 204,205 164,286" fill="#EEF3F4"/> <polygon points="164,335 204,254 204,380 164,380" fill="#EEF3F4"/> <polygon points="354,322 396,380 350,380 332,344" fill="#FFB000"/> <rect x="204" y="232" width="104" height="36" fill="#EEF3F4"/> <rect x="308" y="132" width="40" height="248" fill="#EEF3F4"/> <rect x="176" y="288" width="122" height="34" fill="#FFB000"/> <polygon points="256,98 308,203 282,220 256,166 160,380 114,380" fill="#FFB000"/></svg>
+    <div><h1>Adriana<br>Hermosilla</h1><p class="rol">Tecnóloga Educativa</p></div>
+  </div>
+  <p class="frase">Asesoría en IA · Gestión institucional<br>Educación a distancia · Diseño instruccional</p>
   <ul>
-    <li><a class="principal" href="https://docs.google.com/forms/d/e/1FAIpQLScMciGNU1PeO3re56WgimDOruO0D9hR_lUI5ZL94_MtFswREg/viewform" target="_blank" rel="noopener">Hacerme una consulta<small>Completá el formulario y te respondo por correo</small></a></li>
+    <li><a class="principal" href="https://docs.google.com/forms/d/e/1FAIpQLScMciGNU1PeO3re56WgimDOruO0D9hR_lUI5ZL94_MtFswREg/viewform" target="_blank" rel="noopener">Dejame tu consulta<small>Completá el formulario y te respondo por correo</small></a></li>
     <li><a href="https://adrianahermosilla.github.io/">Mi portfolio<small>Proyectos, recursos y trayectoria</small></a></li>
     <li><a href="https://www.linkedin.com/in/adriana-hermosilla/" target="_blank" rel="noopener">LinkedIn<small>Mi recorrido profesional</small></a></li>
     <li><a href="https://www.instagram.com/adrianahermosillaia/" target="_blank" rel="noopener">Instagram<small>Ideas para dar clase con IA</small></a></li>
