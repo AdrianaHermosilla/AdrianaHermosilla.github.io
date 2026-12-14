@@ -517,14 +517,6 @@ const OBRAS = [
   {t:"canva", c:["flyers"], titulo:"Entrevista Sala de Maestros", meta:"Pieza para redes sociales", img:"c-entrevista-sala.png", url:"https://canva.link/blqihpba2radc3i"},
   {t:"canva", c:["flyers","ccss"], titulo:"Taller Exploradores Sociales", meta:"Flyer de taller para 5.º año", img:"c-exploradores-sociales.png", url:"https://canva.link/evtm9pj1kfx7vvq"}
 ];
-const DEST = {txt:"Destacados", desc:"Cinco proyectos para empezar, con el problema que busca resolver cada uno.", c1:"#ffc233", c2:"#e67700", ico:'<path d="M12 3.5l2.6 5.4 5.9.8-4.3 4.1 1.1 5.8-5.3-2.9-5.3 2.9 1.1-5.8-4.3-4.1 5.9-.8z"/>'};
-const PROBLEMAS = {
-  "Cima Maza 2027: catálogo de capacitación docente":"Para que cada docente encuentre en un solo lugar la capacitación disponible y elija su recorrido.",
-  "Campus en movimiento: newsletter de educación a distancia":"Para que las novedades de educación a distancia no se pierdan entre correos.",
-  "Especialización en IA generativa aplicada a la didáctica educativa":"Para que quien quiera inscribirse entienda qué se cursa y cómo.",
-  "Criterios para evaluar la confiabilidad de la información en internet":"Para que los estudiantes aprendan a decidir en qué fuente confiar.",
-  "Ansaldi y Giordano: preguntas y problemas":"Para analizar un texto entre todos, a partir de preguntas y no de un resumen."
-};
 const HERRAMIENTAS = {canva:"Canva", genially:"Genially", padlet:"Padlet", web:"Sitio web"};
 
 const muro = document.getElementById("muro");
@@ -558,25 +550,24 @@ OBRAS.forEach(o => {
     el("span", {class:"tab t-" + o.t}, HERRAMIENTAS[o.t]),
     el("div", {class:"carpeta"}, marco, el("h3", {}, o.titulo), el("p", {class:"meta"}, o.meta)),
     el("span", {class:"sr"}, " (se abre en una pestaña nueva)"));
-  if (PROBLEMAS[o.titulo]) { o.problema = el("p", {class:"problema"}, PROBLEMAS[o.titulo]); o.nodo.querySelector(".carpeta").append(o.problema); }
   muro.append(o.nodo);
 });
 
-const entra = (o, k) => k === "todo" || (k === "destacados" ? !!o.problema : o.c.includes(k));
+const entra = (o, k) => k === "todo" || o.c.includes(k);
 const cuenta = k => OBRAS.filter(o => entra(o, k)).length;
 function filtrar(k){
-  OBRAS.forEach(o => { o.nodo.hidden = !entra(o, k); if (o.problema) o.problema.hidden = k !== "destacados"; });
+  OBRAS.forEach(o => { o.nodo.hidden = !entra(o, k); });
   filtros.querySelectorAll("button").forEach(b => b.setAttribute("aria-pressed", b.dataset.f === k ? "true" : "false"));
-  descripcion.textContent = (k === "destacados" ? DEST : k === "todo" ? TODO : CATEGORIAS[k]).desc;
+  descripcion.textContent = (k === "todo" ? TODO : CATEGORIAS[k]).desc;
 }
-[["destacados", DEST], ["todo", TODO]].concat(Object.entries(CATEGORIAS)).forEach(([k, d]) => {
+[["todo", TODO]].concat(Object.entries(CATEGORIAS)).forEach(([k, d]) => {
   const ic = el("span", {class:"icono-app", style:"--c1:" + d.c1 + ";--c2:" + d.c2});
   ic.append(icono(d.ico), el("span", {class:"n"}, String(cuenta(k))));
   const b = el("button", {type:"button", class:"filtro", "data-f":k, "aria-pressed":"false"}, ic, el("span", {class:"nombre-f"}, d.txt));
   b.addEventListener("click", () => filtrar(k));
   filtros.append(b);
 });
-filtrar("destacados");
+filtrar("todo");
 </script>
 </body>
 </html>
