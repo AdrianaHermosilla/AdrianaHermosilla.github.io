@@ -135,11 +135,9 @@ svg.icono{width:1.3em;height:1.3em;fill:none;stroke:currentColor;stroke-width:2;
 @media (max-width:520px){.unis .par{grid-template-columns:1fr}}
 
 /* ---------- Quién soy ---------- */
-.quien{position:relative;background:radial-gradient(ellipse at 15% 100%,#24576B 0%,transparent 55%),linear-gradient(160deg,var(--andes) 0%,var(--noche) 100%);color:#fff;padding:clamp(52px,6.5vw,104px) var(--margen) calc(clamp(210px,20vw,290px)*.846 + 10px);display:grid;grid-template-columns:minmax(0,1fr);gap:clamp(36px,5vw,72px);overflow:hidden}
+.quien{position:relative;background:radial-gradient(ellipse at 15% 100%,#24576B 0%,transparent 55%),linear-gradient(160deg,var(--andes) 0%,var(--noche) 100%);color:#fff;padding:clamp(52px,6.5vw,104px) var(--margen) clamp(140px,15vw,220px);display:grid;grid-template-columns:minmax(0,1fr);gap:clamp(36px,5vw,72px);overflow:hidden}
 .quien>*{position:relative;z-index:1}
 .montes{position:absolute!important;z-index:0!important;left:0;right:0;bottom:0;width:100%;height:clamp(130px,16vw,230px);pointer-events:none}
-.racimo{position:absolute!important;z-index:0!important;right:0;transform:scaleX(-1);bottom:0;width:clamp(210px,20vw,290px);height:auto;overflow:visible;pointer-events:none;filter:saturate(.92)}
-@media (prefers-reduced-motion:no-preference){.racimo .balanceo{transform-origin:300px 96px;animation:mecer 8s ease-in-out infinite}@keyframes mecer{0%,100%{transform:rotate(-1.1deg)}50%{transform:rotate(1.1deg)}}}
 .quien blockquote{margin:0;font-family:var(--texto);font-style:italic;font-weight:400;font-size:clamp(1.2rem,1.85vw,1.7rem);line-height:1.3;letter-spacing:-.005em;padding:clamp(22px,2.8vw,40px) clamp(22px,3vw,44px);background:rgba(8,26,34,.55);border:1px solid rgba(255,176,0,.4);border-left:7px solid var(--zonda);border-radius:6px 22px 22px 6px;box-shadow:0 18px 40px -22px rgba(0,0,0,.6)}
 .quien blockquote::before{content:"\201C";font-family:var(--display);font-style:normal;font-weight:800;font-variation-settings:"wdth" 75;font-size:clamp(3rem,5.2vw,4.8rem);line-height:0;color:var(--zonda);vertical-align:-.34em;margin-right:.06em}
 .quien blockquote::after{content:"\201D";font-family:var(--display);font-style:normal;font-weight:800;font-variation-settings:"wdth" 75;font-size:clamp(3rem,5.2vw,4.8rem);line-height:0;color:var(--zonda);vertical-align:-.34em;margin-left:.06em}
@@ -266,7 +264,6 @@ svg.icono{width:1.3em;height:1.3em;fill:none;stroke:currentColor;stroke-width:2;
 <main id="contenido-principal">
 <section class="quien" aria-label="Quién soy">
   <svg class="montes" data-montes viewBox="0 0 1600 420" preserveAspectRatio="xMidYMax slice" aria-hidden="true" focusable="false"></svg>
-  <svg class="racimo" data-racimo viewBox="0 0 520 440" aria-hidden="true" focusable="false"></svg>
   <div class="hago">
     <h2>En qué puedo ayudarte</h2>
     <div class="grupos">
@@ -450,7 +447,7 @@ svg.icono{width:1.3em;height:1.3em;fill:none;stroke:currentColor;stroke-width:2;
   }
   document.querySelectorAll("svg[data-paisaje]").forEach(function(s, i){ dibujar(s, i === 0 ? 900 : 1040); });
 
-  /* montañas que se funden con el racimo */
+  /* montañas al pie de la presentación */
   const mt = document.querySelector("svg[data-montes]");
   if (mt) {
     const frente = [[0,362],[180,332],[360,354],[560,320],[760,352],[980,326],[1180,356],[1380,332],[1600,358]];
@@ -467,90 +464,6 @@ svg.icono{width:1.3em;height:1.3em;fill:none;stroke:currentColor;stroke-width:2;
     h += poli(frente, "rgba(19,49,61,.92)");
     h += '</g>';
     mt.innerHTML = h;
-  }
-  /* racimo de uvas: luz cálida del zonda, reflejo del cielo, hojas de parra y sarmiento */
-  const r = document.querySelector("svg[data-racimo]");
-  if (r) {
-    const azar = function(i){ const s = Math.sin(i * 127.1 + 311.7) * 43758.5453; return s - Math.floor(s); };
-    const CONTORNO = "M0,44 L0,32 C-11,31 -30,37 -42,23 C-35,15 -46,4 -37,-6 C-31,-9 -35,-22 -22,-27 C-18,-31 -8,-41 0,-54 C8,-41 18,-31 22,-27 C35,-22 31,-9 37,-6 C46,4 35,15 42,23 C30,37 11,31 0,32 Z";
-    const MITAD = "M0,44 L0,32 C-11,31 -30,37 -42,23 C-35,15 -46,4 -37,-6 C-31,-9 -35,-22 -22,-27 C-18,-31 -8,-41 0,-54 L0,32 Z";
-    const hoja = function(tx, ty, rot, esc, tono){
-      return '<g transform="translate(' + tx + ' ' + ty + ') rotate(' + rot + ') scale(' + esc + ')">' +
-        '<path d="' + CONTORNO + '" fill="url(#' + tono + ')" stroke="#ffcf6b" stroke-opacity=".45" stroke-width="1.1"/>' +
-        '<path d="' + MITAD + '" fill="#03141b" opacity=".24"/>' +
-        '<g stroke="#d8ef9c" stroke-width="1.1" fill="none" stroke-linecap="round" opacity=".5"><path d="M0,32 L0,-44"/><path d="M0,30 L-34,12"/><path d="M0,30 L34,12"/><path d="M0,14 L-20,-12"/><path d="M0,14 L20,-12"/></g>' +
-        '<path d="M0,44 L0,32" stroke="#5b3d20" stroke-width="3" stroke-linecap="round"/></g>';
-    };
-    const baya = function(x, y, rad, fondo){
-      const c = 'cx="' + x.toFixed(1) + '" cy="' + y.toFixed(1) + '" r="' + rad.toFixed(1) + '"';
-      let s = '<circle cx="' + (x + 3).toFixed(1) + '" cy="' + (y + 5).toFixed(1) + '" r="' + rad.toFixed(1) + '" fill="#080210" opacity="' + (fondo ? .5 : .32) + '"/>';
-      s += '<circle ' + c + ' fill="url(#uva)"/>';
-      s += '<circle ' + c + ' fill="url(#calor)"/>';
-      s += '<circle ' + c + ' fill="url(#reflejo)"/>';
-      s += '<circle ' + c + ' fill="url(#pruina)"/>';
-      if (fondo) {
-        s += '<circle ' + c + ' fill="#0b0412" opacity=".4"/>';
-      } else {
-        const hx = x - rad * .34, hy = y - rad * .42;
-        s += '<ellipse cx="' + hx.toFixed(1) + '" cy="' + hy.toFixed(1) + '" rx="' + (rad * .27).toFixed(1) + '" ry="' + (rad * .14).toFixed(1) + '" transform="rotate(-35 ' + hx.toFixed(1) + ' ' + hy.toFixed(1) + ')" fill="#fff" opacity=".55"/>';
-        s += '<circle cx="' + (x + rad * .38).toFixed(1) + '" cy="' + (y + rad * .5).toFixed(1) + '" r="' + (rad * .07).toFixed(1) + '" fill="#bfeaf2" opacity=".5"/>';
-      }
-      return s;
-    };
-
-    let g = '<defs>' +
-      '<radialGradient id="uva" cx=".34" cy=".3" r=".85"><stop offset="0" stop-color="#b4577f"/><stop offset=".38" stop-color="#6e1d49"/><stop offset="1" stop-color="#1d0716"/></radialGradient>' +
-      '<radialGradient id="calor" cx=".08" cy=".72" r=".75"><stop offset="0" stop-color="#ffb000" stop-opacity=".6"/><stop offset="1" stop-color="#ffb000" stop-opacity="0"/></radialGradient>' +
-      '<radialGradient id="reflejo" cx=".74" cy=".88" r=".6"><stop offset="0" stop-color="#4fb6c9" stop-opacity=".68"/><stop offset="1" stop-color="#4fb6c9" stop-opacity="0"/></radialGradient>' +
-      '<radialGradient id="pruina" cx=".42" cy=".3" r=".62"><stop offset="0" stop-color="#cfe6ff" stop-opacity=".24"/><stop offset="1" stop-color="#cfe6ff" stop-opacity="0"/></radialGradient>' +
-      '<radialGradient id="resplandor" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffb000" stop-opacity=".3"/><stop offset=".55" stop-color="#ff9d4d" stop-opacity=".09"/><stop offset="1" stop-color="#ff9d4d" stop-opacity="0"/></radialGradient>' +
-      '<linearGradient id="hojaA" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#16473f"/><stop offset=".6" stop-color="#4f8a3f"/><stop offset="1" stop-color="#9cc65a"/></linearGradient>' +
-      '<linearGradient id="hojaB" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#0f3a3a"/><stop offset="1" stop-color="#3f7a45"/></linearGradient>' +
-      '<linearGradient id="rama" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9a6d3a"/><stop offset="1" stop-color="#3a2312"/></linearGradient>' +
-      '<linearGradient id="fundir" gradientUnits="userSpaceOnUse" x1="0" y1="250" x2="0" y2="420"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity=".1"/></linearGradient>' +
-      '<mask id="mascara-racimo" maskUnits="userSpaceOnUse" x="-100" y="-100" width="800" height="700"><rect x="-100" y="-100" width="800" height="700" fill="url(#fundir)"/></mask>' +
-      '</defs>';
-
-    g += '<circle cx="300" cy="260" r="290" fill="url(#resplandor)"/>';
-
-    /* hojas de atrás y sarmiento */
-    g += hoja(62, 168, -62, 2.1, "hojaB");
-    g += hoja(452, 150, 52, 1.8, "hojaB");
-    g += '<path d="M-20,52 C90,30 190,58 268,66 C290,69 303,78 305,94 L291,96 C288,86 278,82 264,80 C190,72 90,70 -20,78 Z" fill="url(#rama)"/>';
-    g += '<path d="M-20,52 C90,30 190,58 268,66" fill="none" stroke="#ffcf6b" stroke-opacity=".5" stroke-width="1.6" stroke-linecap="round"/>';
-    g += '<g fill="none" stroke="#9ccc5a" stroke-width="2.4" stroke-linecap="round"><path d="M340,74 C364,54 396,62 394,84 C392,102 366,100 368,86 C369,78 380,78 380,84"/><path d="M150,66 C132,46 100,54 104,76 C107,92 130,88 128,76"/></g>';
-
-    /* racimo: raquis, bayas de fondo y bayas de frente */
-    let cuerpo = '<path d="M298,94 C300,116 304,132 301,156" fill="none" stroke="#3a2312" stroke-width="9" stroke-linecap="round"/>';
-    cuerpo += '<path d="M296,98 C298,118 301,130 299,152" fill="none" stroke="#ffcf6b" stroke-opacity=".4" stroke-width="1.5" stroke-linecap="round"/>';
-    const filas = [6,8,8,7,6,5,4,3,2,1];
-    const frente = [];
-    filas.forEach(function(n, f){
-      const y = 128 + f * 31;
-      const sp = 41 - f * 1.3;
-      if (n > 1) {
-        for (let c = 0; c < n - 1; c++) {
-          const kb = f * 13 + c + 200;
-          const xb = 300 + (c - (n - 2) / 2) * sp + (azar(kb) - .5) * 4;
-          cuerpo += baya(xb, y - 14 + (azar(kb + 7) - .5) * 4, 21 - f * .95, true);
-        }
-      }
-      for (let c = 0; c < n; c++) {
-        const k = f * 10 + c;
-        const x = 300 + (c - (n - 1) / 2) * sp + (f % 2 ? sp * .22 : -sp * .22) + (azar(k) - .5) * 5;
-        const yy = y + (azar(k + 50) - .5) * 6;
-        const rad = 23.5 - f * 1.05 + (azar(k + 90) - .5) * 2.6;
-        frente.push([x, yy, rad]);
-      }
-    });
-    frente.forEach(function(b){ cuerpo += baya(b[0], b[1], b[2], false); });
-    g += '<g mask="url(#mascara-racimo)"><g class="balanceo">' + cuerpo + '</g></g>';
-
-    /* hojas de frente */
-    g += hoja(206, 100, -54, 1.15, "hojaA");
-    g += hoja(392, 104, 54, 1.1, "hojaA");
-    g += '<path d="M392,170 C410,176 424,170 430,160" fill="none" stroke="#9ccc5a" stroke-width="2.2" stroke-linecap="round"/>';
-    r.innerHTML = g;
   }
 
 /* Botón volver arriba */
