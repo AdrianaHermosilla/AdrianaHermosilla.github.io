@@ -171,7 +171,7 @@ svg.icono{width:1.3em;height:1.3em;fill:none;stroke:currentColor;stroke-width:2;
 .pieza{position:relative;display:block;text-decoration:none;margin-top:4px}
 .pieza[hidden]{display:none}
 .tab{position:absolute;left:18px;top:-30px;height:32px;padding:0 16px;display:flex;align-items:center;font:700 .86rem var(--display);color:#fff;border:2px solid var(--tinta);border-bottom:0;border-radius:10px 10px 0 0}
-.t-consejo{background:#0b7285}.t-canva{background:var(--canva)}.t-genially{background:var(--genially)}.t-padlet{background:var(--padlet)}.t-web{background:var(--web)}
+.t-reel{background:#c2255c}.t-consejo{background:#0b7285}.t-canva{background:var(--canva)}.t-genially{background:var(--genially)}.t-padlet{background:var(--padlet)}.t-web{background:var(--web)}
 .carpeta{border:2px solid var(--tinta);border-radius:0 14px 14px 14px;background:#fff;padding:12px 12px 16px;box-shadow:5px 5px 0 var(--tinta);transition:transform .15s ease,box-shadow .15s ease;height:100%}
 .pieza:hover .carpeta,.pieza:focus-visible .carpeta{transform:translate(-3px,-3px);box-shadow:8px 8px 0 var(--zonda)}
 .marco{position:relative;aspect-ratio:16/10;border-radius:6px;overflow:hidden;background:var(--tinta);isolation:isolate}
@@ -487,6 +487,7 @@ const CATEGORIAS = {
 const TODO = {txt:"Ver todo", desc:"", c1:"#5c7f8c", c2:"#1B4353", ico:'<rect x="3" y="3" width="7.5" height="7.5" rx="1.5"/><rect x="13.5" y="3" width="7.5" height="7.5" rx="1.5"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="1.5"/><rect x="13.5" y="13.5" width="7.5" height="7.5" rx="1.5"/>'};
 
 const OBRAS = [
+  {t:"reel", c:["consejos","tec"], titulo:"¿Lo escribió la profe o la IA?", meta:"Reel de Instagram para jugar y votar", img:"tip-reel.jpg", url:"https://www.instagram.com/adrianahermosillaia/reel/Dg8qNaQMe6Z/"},
   {t:"consejo", c:["consejos","tec"], titulo:"Tres errores al pasar lo presencial a lo virtual", meta:"Consejos para instituciones", img:"tip-errores.jpg", url:"consejos.html#virtual"},
   {t:"consejo", c:["consejos","tec"], titulo:"Por qué los cursos genéricos no le sirven a tu equipo", meta:"Consejos para quien organiza capacitaciones", img:"tip-cursos.jpg", url:"consejos.html#equipos"},
   {t:"consejo", c:["consejos","tec"], titulo:"Consignas con IA, sin perder el criterio docente", meta:"Tres claves y un ejemplo de Historia", img:"tip-consignas.jpg", url:"consejos.html#consignas"},
@@ -521,7 +522,7 @@ const OBRAS = [
   {t:"canva", c:["flyers"], titulo:"Entrevista Sala de Maestros", meta:"Pieza para redes sociales", img:"c-entrevista-sala.png", url:"https://canva.link/blqihpba2radc3i"},
   {t:"canva", c:["flyers","ccss"], titulo:"Taller Exploradores Sociales", meta:"Flyer de taller para 5.º año", img:"c-exploradores-sociales.png", url:"https://canva.link/evtm9pj1kfx7vvq"}
 ];
-const HERRAMIENTAS = {consejo:"Consejo", canva:"Canva", genially:"Genially", padlet:"Padlet", web:"Sitio web"};
+const HERRAMIENTAS = {reel:"Reel", consejo:"Consejo", canva:"Canva", genially:"Genially", padlet:"Padlet", web:"Sitio web"};
 
 const muro = document.getElementById("muro");
 const filtros = document.getElementById("filtros");
